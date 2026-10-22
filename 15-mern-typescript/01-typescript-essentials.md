@@ -1,4 +1,4 @@
-# Chapter 47 — TypeScript Essentials for MERN
+# Chapter 55 — TypeScript Essentials for MERN
 
 ## 📖 Definition
 
@@ -232,4 +232,4 @@ type EventName = `${Entity}:${"created" | "deleted"}`;  // "user:created" | ...
 
 ---
 
-[← SQL vs NoSQL](../05-mongodb/05-sql-vs-nosql.md) | [Index](../README.md) | [Next: Project Setup & Architecture →](02-project-setup-architecture.md)
+[← MongoDB Rapid-Fire Q&A](../05-mongodb/13-mongodb-interview-questions.md) | [Index](../README.md) | [Next: Project Setup & Architecture →](02-project-setup-architecture.md)

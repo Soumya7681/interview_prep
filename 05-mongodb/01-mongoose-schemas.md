@@ -1,4 +1,4 @@
-# Chapter 42 — Mongoose Schemas
+# Chapter 45 — Mongoose Schemas
 
 ## 📖 Definition
 
@@ -162,7 +162,7 @@ userSchema.index({ name: "text" });                              // text search
 userSchema.index({ tokenExpires: 1 }, { expireAfterSeconds: 0 }); // TTL
 ```
 
-See [Chapter 43 — Indexing](02-indexing.md) for full details.
+See [Chapter 46 — Indexing](02-indexing.md) for full details.
 
 ## 💻 Code Example — Discriminators (Polymorphism)
 
@@ -224,12 +224,17 @@ export class UsersService {
 
 ## 🎯 Likely Interview Questions
 
-1. **What is Mongoose?**
-2. **Why use schemas with a NoSQL DB?**
-3. **Difference between `pre` and `post` hooks?**
-4. **How would you hash a password before saving?**
-5. **What are virtuals?**
+1. **What is Mongoose?** — An ODM (Object Data Modelling) library for Node.js on top of the MongoDB driver: schemas, type casting, validation, middleware, `populate`, and model methods.
+2. **Why use schemas with a NoSQL DB?** — The database is flexible, but the application needs predictable shapes: validation at write time, defaults, hooks, and fewer `undefined` bugs.
+3. **Difference between `pre` and `post` hooks?** — `pre` runs before the operation and can modify data or abort it (throw); `post` runs after and receives the result — good for logging, cache invalidation, events.
+4. **How would you hash a password before saving?** — `pre("save")` hook: skip if `!this.isModified("password")`, else `this.password = await bcrypt.hash(this.password, 12)`; keep `select: false` on the field. Remember `save` hooks don't run on `updateOne`/`findOneAndUpdate`.
+5. **What are virtuals?** — Computed properties (e.g. `fullName`) that are not stored in MongoDB; include them in output with `toJSON: { virtuals: true }`. Virtual populate can also link related collections without storing ids.
+6. **Document middleware vs query middleware?** — Document middleware (`save`, `validate`, `deleteOne` on a doc) has `this` = document; query middleware (`find`, `updateOne`, `findOneAndUpdate`) has `this` = query. Updates via queries skip `save` hooks.
+7. **What is `select: false`?** — Field is excluded from query results by default; opt in with `.select("+password")`.
+8. **What are discriminators?** — Mongoose's way of storing several schemas (types) in one collection with a `kind` key — e.g. different event types sharing base fields.
+9. **What is `timestamps: true`?** — Adds and maintains `createdAt` and `updatedAt` automatically.
+10. **Instance methods vs statics?** — Methods operate on one document (`user.checkPassword()`); statics on the model (`User.findByEmail()`).
 
 ---
 
-[← Swagger / OpenAPI](../04-express-nestjs/05-swagger.md) | [Index](../README.md) | [Next: Indexing →](02-indexing.md)
+[← Data Modelling & Schema Patterns](07-data-modeling-patterns.md) | [Index](../README.md) | [Next: Indexing →](02-indexing.md)

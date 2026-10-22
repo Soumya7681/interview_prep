@@ -1,4 +1,4 @@
-# Chapter 45 — `populate()` vs `$lookup`
+# Chapter 48 — `populate()` vs `$lookup`
 
 ## 📖 Definitions
 
@@ -189,11 +189,15 @@ Trade off: faster reads, harder updates (you must sync changes). Common in dashb
 
 ## 🎯 Likely Interview Questions
 
-1. **`populate()` vs `$lookup`?**
-2. **When would you choose `$lookup`?**
+1. **`populate()` vs `$lookup`?** — `populate` is Mongoose-only and runs a second query (`$in` on ids) then stitches results in Node; `$lookup` is a server-side join in one aggregation round trip and can filter/sort on joined fields.
+2. **When would you choose `$lookup`?** — When you filter, sort, group or paginate by fields of the joined collection, need computed results, or want one round trip for reporting/analytics.
 3. **How do you filter on a populated field?** — Either `populate({ match: ... })` (post-filter) or `$lookup` + `$match`.
-4. **What's denormalization, and when is it worth it?**
+4. **What's denormalization, and when is it worth it?** — Copying fields from one document into another (e.g. customer name into orders) to avoid joins; worth it when those fields are read often and change rarely, or when a historical snapshot is desired.
+5. **Does `populate` cause N+1 queries?** — No — it batches ids into one `$in` query per populated path; but nested/deep populates add one query per level.
+6. **How do you populate across multiple levels?** — `populate({ path: "author", populate: { path: "company" } })`, or nested `$lookup` stages.
+7. **Why does `$lookup` need an index?** — It searches the joined collection's `foreignField` for every input document; without an index each lookup is a collection scan.
+8. **What is virtual populate?** — Defining a virtual on the parent (`ref`, `localField`, `foreignField`) so you can populate children that store the parent id, without keeping an array of child ids in the parent.
 
 ---
 
-[← Aggregation Pipeline](03-aggregation.md) | [Index](../README.md) | [Next: SQL vs NoSQL →](05-sql-vs-nosql.md)
+[← Aggregation Pipeline](03-aggregation.md) | [Index](../README.md) | [Next: Transactions & Consistency →](08-transactions-consistency.md)

@@ -1,4 +1,4 @@
-# Chapter 53 — Full-Stack Feature Walkthrough: Tasks CRUD
+# Chapter 61 — Full-Stack Feature Walkthrough: Tasks CRUD
 
 ## 📖 What This Chapter Does
 

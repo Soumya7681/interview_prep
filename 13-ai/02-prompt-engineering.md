@@ -1,4 +1,4 @@
-# Chapter 65 — Prompt Engineering
+# Chapter 81 — Prompt Engineering
 
 ## 📖 Definition
 
@@ -74,7 +74,7 @@ const res = await client.messages.create({
 });
 ```
 
-Tagged boundaries plus an explicit "data, not instructions" rule is the first layer of prompt-injection defence (Chapter 73).
+Tagged boundaries plus an explicit "data, not instructions" rule is the first layer of prompt-injection defence (Chapter 89).
 
 ## 💻 Code Example — Few-Shot for a Format You Cannot Describe
 
@@ -129,7 +129,7 @@ Logging the prompt version is what lets you attribute a quality regression to a 
 
 1. **How do you get reliable JSON from an LLM?** — Structured outputs with a JSON schema; validate server-side anyway; do not rely on prose instructions or prefill.
 2. **Zero-shot vs few-shot?** — Zero-shot for tasks the model already knows; few-shot when format or tone is easier to demonstrate than describe.
-3. **Where do you put dynamic content, and why?** — After the stable prefix, so prompt caching still hits (Chapter 74).
+3. **Where do you put dynamic content, and why?** — After the stable prefix, so prompt caching still hits (Chapter 90).
 4. **How do you test prompts?** — A golden dataset plus automated scoring; change one thing at a time and compare against the baseline.
 5. **A prompt that worked last quarter regressed after a model upgrade. Why?** — Prompts are per-model artifacts: emphasis and workarounds written for an older model over-apply on a newer one. Re-baseline and delete dated scaffolding.
 6. **How do you stop the model from following instructions embedded in user data?** — Tag the data, state it is untrusted, keep authority in the system prompt, and never let model output alone trigger a privileged action.

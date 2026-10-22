@@ -1,4 +1,4 @@
-# Chapter 48 — MERN + TypeScript Project Setup & Architecture
+# Chapter 56 — MERN + TypeScript Project Setup & Architecture
 
 ## 📖 Definition
 

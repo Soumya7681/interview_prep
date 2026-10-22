@@ -1,4 +1,4 @@
-# Chapter 56 — MERN + TypeScript Interview Questions (Rapid-Fire)
+# Chapter 64 — MERN + TypeScript Interview Questions (Rapid-Fire)
 
 ## 📖 How to Use This Chapter
 
@@ -132,4 +132,4 @@ Replace the brackets with **your real numbers** — specifics are what interview
 
 ---
 
-[← Production & Deployment](09-production-deployment.md) | [Index](../README.md) | [Next: Frontend Tasks →](../06-machine-coding/01-frontend-tasks.md)
+[← Production & Deployment](09-production-deployment.md) | [Index](../README.md) | [Next: MERN Self-Intro & Project Questions →](../18-mern-interview/01-project-experience.md)

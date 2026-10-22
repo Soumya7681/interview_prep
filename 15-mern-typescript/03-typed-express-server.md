@@ -1,4 +1,4 @@
-# Chapter 49 — Building a Typed Express Server
+# Chapter 57 — Building a Typed Express Server
 
 ## 📖 Definition
 

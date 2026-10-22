@@ -1,4 +1,4 @@
-# Chapter 46 — SQL vs NoSQL
+# Chapter 42 — SQL vs NoSQL
 
 ## 📖 Definitions
 
@@ -175,13 +175,17 @@ try {
 
 ## 🎯 Likely Interview Questions
 
-1. **SQL vs NoSQL — when to use each?**
+1. **SQL vs NoSQL — when to use each?** — SQL for highly relational data, complex ad-hoc joins and strict constraints (banking ledgers, ERP); MongoDB for document-shaped data with evolving schemas, high write volume and horizontal scaling (catalogs, content, user profiles, events).
 2. **Are MongoDB transactions ACID?** — Yes, multi-document since 4.0 (replicas) and 4.2 (sharded).
-3. **Embed vs reference?**
-4. **What's a shard key?**
+3. **Embed vs reference?** — Embed small, bounded data read together with the parent; reference large, unbounded, shared or independently accessed data.
+4. **What's a shard key?** — The field(s) MongoDB uses to split a collection across shards; it should have high cardinality, low frequency, non-monotonic values and appear in most queries.
 5. **Can you do joins in MongoDB?** — `$lookup`.
 6. **Why might you choose MongoDB for a product like Hyscaler's?** — Schemas change frequently as we iterate; docs map naturally to API responses; horizontal scaling on heavy collections.
+7. **What is the CAP theorem and where does MongoDB sit?** — In a network partition you choose Consistency or Availability. A MongoDB replica set is CP by default: only the majority side has a primary accepting writes; with secondary reads you can trade consistency for availability.
+8. **What are the types of NoSQL databases?** — Document (MongoDB), key-value (Redis, DynamoDB), wide-column (Cassandra), graph (Neo4j).
+9. **Vertical vs horizontal scaling?** — Bigger machine vs more machines; MongoDB scales horizontally via sharding, most SQL databases scale vertically plus read replicas.
+10. **What does "schema-flexible" cost you?** — Data quality depends on the app (or `$jsonSchema`), and every reader must handle old document shapes — use validation and schema versioning.
 
 ---
 
-[← populate vs $lookup](04-populate-vs-lookup.md) | [Index](../README.md) | [Next: TypeScript Essentials →](../15-mern-typescript/01-typescript-essentials.md)
+[← Swagger / OpenAPI](../04-express-nestjs/05-swagger.md) | [Index](../README.md) | [Next: CRUD & Query Operators →](06-crud-query-operators.md)

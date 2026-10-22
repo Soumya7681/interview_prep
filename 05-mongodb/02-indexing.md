@@ -1,4 +1,4 @@
-# Chapter 43 — MongoDB Indexing
+# Chapter 46 — MongoDB Indexing
 
 ## 📖 Definition
 
@@ -180,12 +180,18 @@ db.users.dropIndexes();         // drops everything except _id
 
 ## 🎯 Likely Interview Questions
 
-1. **What is an index?**
-2. **Difference between single-field and compound indexes?**
+1. **What is an index?** — A B-tree of field values (sorted) that points to documents, letting MongoDB find and sort data without scanning the whole collection. Cost: extra storage, RAM and slower writes.
+2. **Difference between single-field and compound indexes?** — Single indexes one field (direction irrelevant for sorting); compound indexes several fields in a defined order and can serve queries on any **prefix** of those fields, plus sorts that match the order or its exact reverse.
 3. **How do you diagnose a slow MongoDB query?** — `.explain("executionStats")`, look for COLLSCAN.
-4. **What's the ESR rule?**
-5. **Why is a unique index useful?**
-6. **What's a TTL index?**
+4. **What's the ESR rule?** — Order compound index fields as Equality, then Sort, then Range, so the index both filters and returns documents already sorted (no in-memory SORT).
+5. **Why is a unique index useful?** — Enforces uniqueness at the database level (e.g. email) even under concurrent writes, where an app-level "check then insert" has a race condition. Violations give error code 11000.
+6. **What's a TTL index?** — A single-field index on a date with `expireAfterSeconds`; a background task (~every 60s) deletes expired documents — sessions, OTPs, logs.
+7. **What is a multikey index?** — An index on an array field, with one entry per element; a compound index can contain at most one array field.
+8. **What is a covered query?** — All queried and returned fields are in the index, so MongoDB never reads documents (`totalDocsExamined: 0`).
+9. **Partial vs sparse index?** — Partial indexes only documents matching a filter expression (e.g. `status: "active"`); sparse only documents that have the field. Partial is the more flexible, recommended option.
+10. **Why not index every field?** — Each index slows writes, uses RAM and disk; the working set may stop fitting in memory. Index for your real queries and drop unused ones (`$indexStats`).
+11. **Can a `$regex` query use an index?** — Only efficiently when anchored at the start and case-sensitive (`/^abc/`).
+12. **How do you build an index on a large production collection?** — Since 4.2 builds lock only briefly at start and end; still build off-peak, or roll through replica-set members one at a time for very large collections.
 
 ---
 

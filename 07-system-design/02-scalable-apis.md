@@ -1,4 +1,4 @@
-# Chapter 60 — Scalable APIs
+# Chapter 76 — Scalable APIs
 
 ## 📖 Definition
 

@@ -1,4 +1,4 @@
-# Chapter 63 — API Security
+# Chapter 79 — API Security
 
 ## 📖 Goal
 

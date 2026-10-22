@@ -1,4 +1,4 @@
-# Chapter 57 — Frontend Machine Coding Tasks
+# Chapter 73 — Frontend Machine Coding Tasks
 
 ## 📖 What Interviewers Are Testing
 
@@ -383,4 +383,4 @@ src/
 
 ---
 
-[← MERN + TS Rapid-Fire Q&A](../15-mern-typescript/10-mern-interview-questions.md) | [Index](../README.md) | [Next: Backend Tasks →](02-backend-tasks.md)
+[← Git, Agile, Testing & Deployment](../18-mern-interview/08-git-agile-deployment-questions.md) | [Index](../README.md) | [Next: Backend Tasks →](02-backend-tasks.md)

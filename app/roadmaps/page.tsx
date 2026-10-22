@@ -71,7 +71,7 @@ export default function RoadmapsPage() {
         <p className="rmi-guide-link">
           Long-form version, with interview questions:{" "}
           <Link href="/14-roadmaps/01-how-to-use-these-roadmaps">
-            Ch 103 — How to Use These Roadmaps
+            Ch 140 — How to Use These Roadmaps
           </Link>
         </p>
       </section>

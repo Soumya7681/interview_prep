@@ -185,4 +185,4 @@ debug() {}
 
 ---
 
-[← Guards / Interceptors](04-guards-middleware-interceptors.md) | [Index](../README.md) | [Next: Mongoose Schemas →](../05-mongodb/01-mongoose-schemas.md)
+[← Guards / Interceptors](04-guards-middleware-interceptors.md) | [Index](../README.md) | [Next: SQL vs NoSQL →](../05-mongodb/05-sql-vs-nosql.md)

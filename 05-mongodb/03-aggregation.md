@@ -1,4 +1,4 @@
-# Chapter 44 — Aggregation Pipeline
+# Chapter 47 — Aggregation Pipeline
 
 ## 📖 Definition
 
@@ -219,11 +219,17 @@ export class StatsService {
 
 ## 🎯 Likely Interview Questions
 
-1. **What is the aggregation pipeline?**
-2. **Common stages?**
+1. **What is the aggregation pipeline?** — A framework where documents pass through ordered stages, each transforming the stream (filter, reshape, group, join, sort), similar to a Unix pipe or SQL `SELECT … GROUP BY`.
+2. **Common stages?** — `$match`, `$project`/`$addFields`, `$group`, `$sort`, `$limit`/`$skip`, `$lookup`, `$unwind`, `$facet`, `$bucket`, `$count`, `$merge`/`$out`, `$setWindowFields`.
 3. **`$lookup` vs `populate`?** — `$lookup` is a single-query DB join; `populate` is a separate query issued by Mongoose. Use `$lookup` when you also need to filter/sort by joined fields.
-4. **How does `$facet` work?**
+4. **How does `$facet` work?** — Runs several sub-pipelines on the same input documents in one stage and returns one document with a field per sub-pipeline — e.g. page of results + total count + category counts.
 5. **How would you optimize a slow aggregation?** — Match first, index relevant fields, project minimally, avoid unwinding huge arrays.
+6. **What is `$unwind` and when is it dangerous?** — Outputs one document per array element; on large arrays it multiplies documents and memory — prefer `$filter`/`$map`/`$reduce` when you just need computations on the array.
+7. **`$group` accumulators you know?** — `$sum`, `$avg`, `$min`, `$max`, `$first`, `$last`, `$push`, `$addToSet`, `$count`, `$top`/`$topN` (5.2+).
+8. **What is the memory limit of a stage?** — 100 MB; `allowDiskUse: true` lets stages spill to disk (default on since 6.0).
+9. **`$out` vs `$merge`?** — `$out` replaces a whole collection with the results; `$merge` inserts/updates/merges into an existing collection — used for incremental materialised views.
+10. **`$project` vs `$addFields`?** — `$project` reshapes and drops unspecified fields; `$addFields`/`$set` adds fields and keeps the rest.
+11. **Which stages can use indexes?** — `$match` and `$sort` at the start of the pipeline (and `$geoNear`, which must be first); `$lookup` uses the index on `foreignField` of the joined collection.
 
 ---
 

@@ -1,4 +1,4 @@
-# Chapter 74 — Cost & Latency Optimization
+# Chapter 90 — Cost & Latency Optimization
 
 ## 📖 Definition
 
@@ -208,4 +208,4 @@ Without per-route attribution you cannot tell which feature is burning the budge
 
 ---
 
-[← AI Security](10-ai-security.md) | [Index](../README.md) | [Next: Coding Question Tracker →](../11-dsa-coding-questions.md)
+[← AI Security](10-ai-security.md) | [Index](../README.md) | [Next: ML Fundamentals →](../17-genai-ml/01-ml-fundamentals.md)

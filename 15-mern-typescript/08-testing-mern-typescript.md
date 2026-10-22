@@ -1,4 +1,4 @@
-# Chapter 54 — Testing a MERN + TypeScript App
+# Chapter 62 — Testing a MERN + TypeScript App
 
 ## 📖 Definition
 
