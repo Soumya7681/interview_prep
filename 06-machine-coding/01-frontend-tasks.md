@@ -1,4 +1,4 @@
-# Chapter 42 — Frontend Machine Coding Tasks
+# Chapter 57 — Frontend Machine Coding Tasks
 
 ## 📖 What Interviewers Are Testing
 
@@ -383,4 +383,4 @@ src/
 
 ---
 
-[← MongoDB: SQL vs NoSQL](../05-mongodb/05-sql-vs-nosql.md) | [Index](../README.md) | [Next: Backend Tasks →](02-backend-tasks.md)
+[← MERN + TS Rapid-Fire Q&A](../15-mern-typescript/10-mern-interview-questions.md) | [Index](../README.md) | [Next: Backend Tasks →](02-backend-tasks.md)

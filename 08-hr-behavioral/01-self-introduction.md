@@ -1,4 +1,4 @@
-# Chapter 49 — Self-Introduction
+# Chapter 76 — Self-Introduction
 
 ## 📖 Why It Matters
 
@@ -77,4 +77,4 @@ This puts you in control of the next 5 minutes.
 
 ---
 
-[← API Security](../07-system-design/05-api-security.md) | [Index](../README.md) | [Next: Common HR Questions →](02-common-questions.md)
+[← Coding Question Tracker](../11-dsa-coding-questions.md) | [Index](../README.md) | [Next: Common Questions →](02-common-questions.md)

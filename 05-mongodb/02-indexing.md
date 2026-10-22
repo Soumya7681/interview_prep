@@ -1,4 +1,4 @@
-# Chapter 38 — MongoDB Indexing
+# Chapter 43 — MongoDB Indexing
 
 ## 📖 Definition
 
@@ -189,4 +189,4 @@ db.users.dropIndexes();         // drops everything except _id
 
 ---
 
-[← Schemas](01-mongoose-schemas.md) | [Index](../README.md) | [Next: Aggregation →](03-aggregation.md)
+[← Mongoose Schemas](01-mongoose-schemas.md) | [Index](../README.md) | [Next: Aggregation Pipeline →](03-aggregation.md)

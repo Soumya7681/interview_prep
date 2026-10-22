@@ -1,4 +1,4 @@
-# Chapter 31 — Rate Limiting
+# Chapter 36 — Rate Limiting
 
 ## 📖 Definition
 

@@ -1,4 +1,4 @@
-# Chapter 30 — Pagination
+# Chapter 35 — Pagination
 
 ## 📖 Definition
 
@@ -198,4 +198,4 @@ function InfiniteFeed() {
 
 ---
 
-[← S3 Uploads](08-file-upload-s3.md) | [Index](../README.md) | [Next: Rate Limiting →](10-rate-limiting.md)
+[← File Upload (S3)](08-file-upload-s3.md) | [Index](../README.md) | [Next: Rate Limiting →](10-rate-limiting.md)

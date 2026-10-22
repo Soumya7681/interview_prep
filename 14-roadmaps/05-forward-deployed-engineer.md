@@ -1,4 +1,4 @@
-# Chapter 92 — Forward Deployed Engineer (FDE) Roadmap
+# Chapter 107 — Forward Deployed Engineer (FDE) Roadmap
 
 ## 📖 Definition
 
@@ -176,4 +176,4 @@ TypeScript or Python · Postgres and one warehouse · Docker, Terraform basics �
 
 ---
 
-[← Prompt Engineer Roadmap](04-prompt-engineer.md) | [Index](../README.md) | [Next: Data Engineer Roadmap →](06-data-engineer.md)
+[← Prompt Engineer](04-prompt-engineer.md) | [Index](../README.md) | [Next: Data Engineer →](06-data-engineer.md)

@@ -20,7 +20,7 @@ export const BRAND = "JobPrep";
 
 export const SITE_NAME = "Full-Stack Interview Prep Book";
 export const SITE_TAGLINE =
-  "Free, structured MERN / React + Node.js interview preparation — JavaScript, React, Node.js, NestJS, MongoDB, system design, DSA, and HR rounds.";
+  "Free, structured MERN / React + Node.js interview preparation — JavaScript, TypeScript, React, Redux, Node.js, NestJS, MongoDB, system design, DSA, and HR rounds.";
 
 // Target employers. Surfaced on the landing page and folded into SEO keywords so
 // the site is discoverable for "<company> interview preparation" queries.
@@ -54,6 +54,10 @@ export const SEO_KEYWORDS: string[] = [
   "full stack interview preparation",
   "MERN stack interview questions",
   "React interview questions",
+  "Redux interview questions",
+  "Redux Toolkit interview questions",
+  "TypeScript interview questions",
+  "MERN stack with TypeScript",
   "Node.js interview questions",
   "JavaScript interview questions",
   "NestJS interview questions",

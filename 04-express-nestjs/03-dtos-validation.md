@@ -1,4 +1,4 @@
-# Chapter 34 — DTOs and Validation
+# Chapter 39 — DTOs and Validation
 
 ## 📖 Definition
 
@@ -217,4 +217,4 @@ app.post("/users", (req, res) => {
 
 ---
 
-[← DI](02-dependency-injection.md) | [Index](../README.md) | [Next: Guards / Middleware / Interceptors →](04-guards-middleware-interceptors.md)
+[← Dependency Injection](02-dependency-injection.md) | [Index](../README.md) | [Next: Guards / Interceptors →](04-guards-middleware-interceptors.md)

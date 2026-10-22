@@ -1,4 +1,4 @@
-# Chapter 28 — Error Handling
+# Chapter 33 — Error Handling
 
 ## 📖 Definition
 
@@ -184,4 +184,4 @@ app.get("/users/:id", async (req, res) => {
 
 ---
 
-[← MVC](06-mvc-architecture.md) | [Index](../README.md) | [Next: File Upload (S3) →](08-file-upload-s3.md)
+[← MVC Architecture](06-mvc-architecture.md) | [Index](../README.md) | [Next: File Upload (S3) →](08-file-upload-s3.md)

@@ -1,4 +1,4 @@
-# Chapter 51 — Night-Before Revision Sheet
+# Chapter 101 — Night-Before Revision Sheet
 
 > One page. Read it slowly. Sleep early.
 
@@ -181,4 +181,4 @@ That's your kernel.
 
 ---
 
-[← HR Common Questions](08-hr-behavioral/02-common-questions.md) | [Index](README.md) | [Next: Appendix →](10-appendix.md)
+[← Other Companies](../12-company-questions/23-other.md) | [Index](README.md) | [Next: Documents & Q&A →](10-appendix.md)

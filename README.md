@@ -10,7 +10,9 @@
 **JobPrep** is more than just a markdown repository; it is a fully functional Next.js 15 application built to serve as the ultimate interview companion. It contains deep, highly-curated knowledge tailored for top tech companies (FAANG and leading Service Providers).
 
 **Key Features:**
-- **Comprehensive Curriculum:** Deep dives into JavaScript, React, Node.js, NestJS, and MongoDB.
+- **Comprehensive Curriculum:** Deep dives into JavaScript, React, Redux, Node.js, NestJS, and MongoDB.
+- **Redux in Depth:** 6 TypeScript chapters — core concepts, Redux Toolkit, async thunks, RTK Query, selectors & normalised state, middleware and testing.
+- **MERN Stack + TypeScript:** 10 chapters that wire the whole stack together with types — project setup, typed Express, Mongoose with TS, JWT auth end to end, React with TS, a full-stack CRUD walkthrough, testing, deployment, and a 70-question rapid-fire sheet.
 - **AI / LLM Engineering:** 11 chapters on LLM fundamentals, prompt engineering, embeddings, RAG, tool calling, agents, streaming, evals, AI security, and cost optimization.
 - **System Design & Architecture:** Real-world examples of microservices, database indexing, and scaling.
 - **Company-Specific Tracks:** Exact questions from recent hiring cycles at 23 companies including Google, Meta, Amazon, TCS, Infosys, and more.
@@ -23,18 +25,33 @@ Every technical concept across the curriculum strictly follows the same pedagogi
 
 ---
 
+## 🗺️ Reading Order
+
+The book is arranged as one path. Chapters are numbered in this order, and every chapter ends with Previous / Next links, so you can read it straight through.
+
+| Part | Sections | Chapters |
+|------|----------|----------|
+| **1 · Core MERN stack** | JavaScript → React → Redux → Node.js → Express / NestJS → MongoDB | 1–46 |
+| **2 · Putting it together** | MERN Stack + TypeScript | 47–56 |
+| **3 · Interview rounds** | Machine Coding → System Design → AI / LLM Engineering → DSA & Coding → HR & Behavioral → Company-Specific Questions | 57–100 |
+| **4 · Revision & career** | Night-Before Revision, Documents & Q&A, Career Roadmaps | 101–109 |
+
+---
+
 ## 🎯 How to Use This Book
 
 ### One week out
-- Master **JavaScript**, **React**, and **Node.js**.
+- Master **JavaScript**, **React**, **Redux**, and **Node.js**.
 - Type out every code example by hand — don't copy-paste.
 
 ### Two days out
 - Read **Express/NestJS** and **MongoDB**.
+- Work through **MERN Stack + TypeScript**, especially the Full-Stack Feature Walkthrough.
 - Walk through **Machine Coding** exercises with a timer.
 
 ### One day out
 - Skim **System Design**.
+- Read the **MERN + TS Rapid-Fire Q&A** chapter.
 - Practice the **HR / Behavioral** self-introduction out loud, recorded.
 
 ### The morning of

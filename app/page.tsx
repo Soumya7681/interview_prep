@@ -80,8 +80,8 @@ function firstHrefOf(folder: string, file: string) {
 // order a typical full-stack loop runs. Titles must match MANIFEST.
 const ROUNDS: Array<{ name: string; checks: string; sections: string[] }> = [
   { name: "Fundamentals", checks: "Can you explain the language, not just use it?", sections: ["JavaScript"] },
-  { name: "Frontend", checks: "Hooks, rendering, and a component built live.", sections: ["React", "Machine Coding"] },
-  { name: "Backend", checks: "APIs, auth, data modelling and the event loop.", sections: ["Node.js", "Express / NestJS", "MongoDB"] },
+  { name: "Frontend", checks: "Hooks, rendering, Redux state, and a component built live.", sections: ["React", "Redux", "Machine Coding"] },
+  { name: "Backend", checks: "APIs, auth, data modelling, and a typed MERN feature end to end.", sections: ["Node.js", "Express / NestJS", "MongoDB", "MERN Stack + TypeScript"] },
   { name: "System design", checks: "Trade-offs at scale, out loud, on a whiteboard.", sections: ["System Design", "AI / LLM Engineering"] },
   { name: "Coding", checks: "Problem solving under a timer.", sections: ["DSA & Coding"] },
   { name: "HR", checks: "Your story, conflicts, and why this company.", sections: ["HR & Behavioral"] },

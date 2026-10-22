@@ -1,4 +1,4 @@
-# Chapter 48 — API Security
+# Chapter 63 — API Security
 
 ## 📖 Goal
 
@@ -155,7 +155,7 @@ app.param("id", (req, res, next, val) => {
   next();
 });
 
-// File upload size — done by Multer (see Chapter 29)
+// File upload size — done by Multer (see Chapter 34)
 ```
 
 ## 💻 Code Example — Logging Without Secrets
@@ -242,4 +242,4 @@ Never commit `.env`. Use `.env.example` for templates.
 
 ---
 
-[← Monolith vs Microservices](04-monolith-vs-microservices.md) | [Index](../README.md) | [Next: Self-Introduction →](../08-hr-behavioral/01-self-introduction.md)
+[← Monolith vs Microservices](04-monolith-vs-microservices.md) | [Index](../README.md) | [Next: LLM Fundamentals →](../13-ai/01-llm-fundamentals.md)

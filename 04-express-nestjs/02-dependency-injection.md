@@ -1,4 +1,4 @@
-# Chapter 33 — Dependency Injection in NestJS
+# Chapter 38 — Dependency Injection in NestJS
 
 ## 📖 Definition
 

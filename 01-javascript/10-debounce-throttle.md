@@ -190,4 +190,4 @@ window.addEventListener("mousemove", rafThrottle(updatePosition));
 
 ---
 
-[← Promises](09-promises.md) | [Index](../README.md) | [Next: React Components →](../02-react/01-functional-components.md)
+[← Promises](09-promises.md) | [Index](../README.md) | [Next: Functional Components →](../02-react/01-functional-components.md)

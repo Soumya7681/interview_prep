@@ -1,4 +1,4 @@
-# Chapter 90 — Machine Learning Engineer Roadmap
+# Chapter 105 — Machine Learning Engineer Roadmap
 
 ## 📖 Definition
 
@@ -152,4 +152,4 @@ PyTorch · scikit-learn · XGBoost or LightGBM · pandas or Polars · MLflow or 
 
 ---
 
-[← AI Engineer Roadmap](02-ai-engineer.md) | [Index](../README.md) | [Next: Prompt Engineer Roadmap →](04-prompt-engineer.md)
+[← AI Engineer](02-ai-engineer.md) | [Index](../README.md) | [Next: Prompt Engineer →](04-prompt-engineer.md)

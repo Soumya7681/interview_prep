@@ -1,4 +1,4 @@
-# Chapter 84 — RAG vs Fine-Tuning
+# Chapter 71 — RAG vs Fine-Tuning
 
 ## 📖 Definition
 

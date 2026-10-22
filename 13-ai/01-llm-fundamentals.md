@@ -1,4 +1,4 @@
-# Chapter 77 — LLM Fundamentals
+# Chapter 64 — LLM Fundamentals
 
 ## 📖 Definition
 
@@ -81,7 +81,7 @@ class Chat {
 }
 ```
 
-Rules the API enforces: first message must be `user`, and history grows linearly — so token cost per turn grows linearly too. That growth is why prompt caching (Chapter 87) exists.
+Rules the API enforces: first message must be `user`, and history grows linearly — so token cost per turn grows linearly too. That growth is why prompt caching (Chapter 74) exists.
 
 ## 💻 Code Example — Count Tokens Before You Send
 
@@ -118,8 +118,8 @@ Two things trip people up on current models:
 
 - **Support triage** — Haiku classifies the ticket, Sonnet drafts the reply, human approves.
 - **Code review bot** — diff in, structured findings out, posted as PR comments.
-- **Internal search** — retrieval (Chapter 80) plus an LLM to answer over the retrieved chunks.
-- **Data extraction** — unstructured invoices/emails to strict JSON (Chapter 78).
+- **Internal search** — retrieval (Chapter 67) plus an LLM to answer over the retrieved chunks.
+- **Data extraction** — unstructured invoices/emails to strict JSON (Chapter 65).
 
 ## 🎯 Likely Interview Questions
 
@@ -132,4 +132,4 @@ Two things trip people up on current models:
 
 ---
 
-[← Reference: Documents & Q&A](../10-appendix.md) | [Index](../README.md) | [Next: Prompt Engineering →](02-prompt-engineering.md)
+[← API Security](../07-system-design/05-api-security.md) | [Index](../README.md) | [Next: Prompt Engineering →](02-prompt-engineering.md)

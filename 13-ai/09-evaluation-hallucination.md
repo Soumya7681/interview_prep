@@ -1,4 +1,4 @@
-# Chapter 85 — Evaluation & Hallucination
+# Chapter 72 — Evaluation & Hallucination
 
 ## 📖 Definition
 
@@ -10,7 +10,7 @@ An LLM predicts plausible tokens; it has no built-in notion of "I do not know". 
 
 ### Four layers of defence
 
-1. **Grounding** — retrieval plus "answer only from the provided context" (Chapter 80).
+1. **Grounding** — retrieval plus "answer only from the provided context" (Chapter 67).
 2. **Constraints** — structured outputs and enums remove entire classes of invented output.
 3. **Verification** — check claims mechanically: does the cited ID exist? does the code compile? does the SQL parse?
 4. **Escape hatch** — an explicit, rewarded way to say "not in the docs". Without it, the model must invent something.

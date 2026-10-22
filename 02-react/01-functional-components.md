@@ -136,4 +136,4 @@ function TodoList({ todos }) {
 
 ---
 
-[← JS: Debounce](../01-javascript/10-debounce-throttle.md) | [Index](../README.md) | [Next: Props vs State →](02-props-vs-state.md)
+[← Debounce / Throttle](../01-javascript/10-debounce-throttle.md) | [Index](../README.md) | [Next: Props vs State →](02-props-vs-state.md)

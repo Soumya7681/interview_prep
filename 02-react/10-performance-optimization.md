@@ -214,4 +214,4 @@ gzip / brotli at CDN level
 
 ---
 
-[← Virtual DOM](09-virtual-dom-reconciliation.md) | [Index](../README.md) | [Next: Redux Toolkit →](11-redux-toolkit.md)
+[← Virtual DOM & Reconciliation](09-virtual-dom-reconciliation.md) | [Index](../README.md) | [Next: Redux Core Concepts →](../16-redux/01-redux-core-concepts.md)

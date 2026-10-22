@@ -126,7 +126,7 @@ const AI_ENGINEER: RoadmapTrack = {
             "What happens when you exceed it (truncation, 400s)",
             "Counting tokens before a request instead of guessing",
           ],
-          ref: { href: "/13-ai/01-llm-fundamentals", label: "Ch 77 — LLM Fundamentals" },
+          ref: { href: "/13-ai/01-llm-fundamentals", label: "Ch 64 — LLM Fundamentals" },
         },
         {
           id: "ai-sampling",
@@ -151,7 +151,7 @@ const AI_ENGINEER: RoadmapTrack = {
             "Time-to-first-token vs total latency",
             "Why long outputs need streaming to avoid HTTP timeouts",
           ],
-          ref: { href: "/13-ai/07-streaming-responses", label: "Ch 83 — Streaming Responses" },
+          ref: { href: "/13-ai/07-streaming-responses", label: "Ch 70 — Streaming Responses" },
         },
         {
           id: "ai-structured-output",
@@ -179,7 +179,7 @@ const AI_ENGINEER: RoadmapTrack = {
           ],
           ref: {
             href: "/13-ai/11-cost-latency-optimization",
-            label: "Ch 87 — Cost & Latency Optimization",
+            label: "Ch 74 — Cost & Latency Optimization",
           },
         },
       ],
@@ -203,7 +203,7 @@ const AI_ENGINEER: RoadmapTrack = {
             "Saying it once, at normal volume",
             "XML tags to separate instructions from data",
           ],
-          ref: { href: "/13-ai/02-prompt-engineering", label: "Ch 78 — Prompt Engineering" },
+          ref: { href: "/13-ai/02-prompt-engineering", label: "Ch 65 — Prompt Engineering" },
         },
         {
           id: "ai-few-shot",
@@ -230,7 +230,7 @@ const AI_ENGINEER: RoadmapTrack = {
           ],
           ref: {
             href: "/13-ai/09-evaluation-hallucination",
-            label: "Ch 85 — Evaluation & Hallucination",
+            label: "Ch 72 — Evaluation & Hallucination",
           },
         },
         {
@@ -276,7 +276,7 @@ const AI_ENGINEER: RoadmapTrack = {
             "Keeping headings and tables intact",
             "Metadata on every chunk",
           ],
-          ref: { href: "/13-ai/04-rag", label: "Ch 80 — RAG Pipeline" },
+          ref: { href: "/13-ai/04-rag", label: "Ch 67 — RAG Pipeline" },
         },
         {
           id: "ai-embeddings",
@@ -290,7 +290,7 @@ const AI_ENGINEER: RoadmapTrack = {
           ],
           ref: {
             href: "/13-ai/03-embeddings-vector-search",
-            label: "Ch 79 — Embeddings & Vector Search",
+            label: "Ch 66 — Embeddings & Vector Search",
           },
         },
         {
@@ -356,7 +356,7 @@ const AI_ENGINEER: RoadmapTrack = {
             "Strict schemas",
             "Errors as tool results, not exceptions",
           ],
-          ref: { href: "/13-ai/05-tool-calling", label: "Ch 81 — Tool / Function Calling" },
+          ref: { href: "/13-ai/05-tool-calling", label: "Ch 68 — Tool / Function Calling" },
         },
         {
           id: "ai-mcp",
@@ -364,7 +364,7 @@ const AI_ENGINEER: RoadmapTrack = {
           kind: "recommended",
           summary: "A standard way to expose tools and data to models across clients.",
           topics: ["Server basics", "When MCP beats a bespoke tool", "Auth boundaries"],
-          ref: { href: "/13-ai/06-ai-agents", label: "Ch 82 — AI Agents & MCP" },
+          ref: { href: "/13-ai/06-ai-agents", label: "Ch 69 — AI Agents & MCP" },
         },
         {
           id: "ai-agent-loop",
@@ -415,7 +415,7 @@ const AI_ENGINEER: RoadmapTrack = {
           ],
           ref: {
             href: "/13-ai/11-cost-latency-optimization",
-            label: "Ch 87 — Cost & Latency Optimization",
+            label: "Ch 74 — Cost & Latency Optimization",
           },
         },
         {
@@ -452,7 +452,7 @@ const AI_ENGINEER: RoadmapTrack = {
             "Output validation before any action",
             "Red-teaming your own app",
           ],
-          ref: { href: "/13-ai/10-ai-security", label: "Ch 86 — AI Security" },
+          ref: { href: "/13-ai/10-ai-security", label: "Ch 73 — AI Security" },
         },
         {
           id: "ai-privacy",
@@ -477,7 +477,7 @@ const AI_ENGINEER: RoadmapTrack = {
     "Published eval numbers before and after one change",
     "A written post-mortem of a failure mode you fixed",
   ],
-  chapter: { href: "/14-roadmaps/02-ai-engineer", label: "Ch 89 — AI Engineer (full guide)" },
+  chapter: { href: "/14-roadmaps/02-ai-engineer", label: "Ch 104 — AI Engineer (full guide)" },
 };
 
 const ML_ENGINEER: RoadmapTrack = {
@@ -605,7 +605,7 @@ const ML_ENGINEER: RoadmapTrack = {
           label: "Fine-tuning & LoRA",
           summary: "Full fine-tunes are rarely necessary. Adapters give most of the gain for a fraction of the memory.",
           topics: ["Transfer learning", "LoRA / QLoRA", "Dataset size vs overfitting", "When RAG is the better answer"],
-          ref: { href: "/13-ai/08-rag-vs-finetuning", label: "Ch 84 — RAG vs Fine-Tuning" },
+          ref: { href: "/13-ai/08-rag-vs-finetuning", label: "Ch 71 — RAG vs Fine-Tuning" },
         },
         {
           id: "ml-gpu-budget",
@@ -700,7 +700,7 @@ const ML_ENGINEER: RoadmapTrack = {
     "A fine-tune with honest before/after numbers and its training cost",
     "A paper reproduction repo",
   ],
-  chapter: { href: "/14-roadmaps/03-ml-engineer", label: "Ch 90 — ML Engineer (full guide)" },
+  chapter: { href: "/14-roadmaps/03-ml-engineer", label: "Ch 105 — ML Engineer (full guide)" },
 };
 
 const PROMPT_ENGINEER: RoadmapTrack = {
@@ -736,7 +736,7 @@ const PROMPT_ENGINEER: RoadmapTrack = {
           label: "Tokens & context",
           summary: "The unit of cost and the ceiling on input, in one concept.",
           topics: ["Tokenisation quirks", "Context window budgeting", "Truncation behaviour"],
-          ref: { href: "/13-ai/01-llm-fundamentals", label: "Ch 77 — LLM Fundamentals" },
+          ref: { href: "/13-ai/01-llm-fundamentals", label: "Ch 64 — LLM Fundamentals" },
         },
         {
           id: "pe-sampling",
@@ -766,7 +766,7 @@ const PROMPT_ENGINEER: RoadmapTrack = {
           label: "Role, task, constraints, format",
           summary: "The four-part skeleton behind almost every production prompt.",
           topics: ["Ordering for cacheability", "Constraints over pleading", "Fallback instruction for missing data"],
-          ref: { href: "/13-ai/02-prompt-engineering", label: "Ch 78 — Prompt Engineering" },
+          ref: { href: "/13-ai/02-prompt-engineering", label: "Ch 65 — Prompt Engineering" },
         },
         {
           id: "pe-few-shot",
@@ -815,7 +815,7 @@ const PROMPT_ENGINEER: RoadmapTrack = {
           topics: ["Sourcing real cases", "Covering edge cases", "Keeping the set frozen for comparability"],
           ref: {
             href: "/13-ai/09-evaluation-hallucination",
-            label: "Ch 85 — Evaluation & Hallucination",
+            label: "Ch 72 — Evaluation & Hallucination",
           },
         },
         {
@@ -858,7 +858,7 @@ const PROMPT_ENGINEER: RoadmapTrack = {
           topics: ["Prefix stability", "Verifying cache reads in usage", "Trimming dead instructions", "Output token caps"],
           ref: {
             href: "/13-ai/11-cost-latency-optimization",
-            label: "Ch 87 — Cost & Latency Optimization",
+            label: "Ch 74 — Cost & Latency Optimization",
           },
         },
         {
@@ -866,14 +866,14 @@ const PROMPT_ENGINEER: RoadmapTrack = {
           label: "Context assembly",
           summary: "In a RAG app, the retrieved context is most of the prompt. Its order and framing matter.",
           topics: ["Chunk ordering", "Deduplicating context", "Token budget per section"],
-          ref: { href: "/13-ai/04-rag", label: "Ch 80 — RAG Pipeline" },
+          ref: { href: "/13-ai/04-rag", label: "Ch 67 — RAG Pipeline" },
         },
         {
           id: "pe-tool-descriptions",
           label: "Tool descriptions",
           summary: "A tool description is a prompt. Vague ones cause the wrong tool to fire.",
           topics: ["Naming and when-to-use guidance", "Parameter descriptions", "Testing tool selection"],
-          ref: { href: "/13-ai/05-tool-calling", label: "Ch 81 — Tool / Function Calling" },
+          ref: { href: "/13-ai/05-tool-calling", label: "Ch 68 — Tool / Function Calling" },
         },
       ],
     },
@@ -889,7 +889,7 @@ const PROMPT_ENGINEER: RoadmapTrack = {
           label: "Prompt injection",
           summary: "Assume any text from outside your system is trying to give orders.",
           topics: ["Direct and indirect injection", "Data/instruction separation", "Output validation before action"],
-          ref: { href: "/13-ai/10-ai-security", label: "Ch 86 — AI Security" },
+          ref: { href: "/13-ai/10-ai-security", label: "Ch 73 — AI Security" },
         },
         {
           id: "pe-jailbreak",
@@ -925,7 +925,7 @@ const PROMPT_ENGINEER: RoadmapTrack = {
     "A prompt library with documented failure cases",
     "A red-team write-up",
   ],
-  chapter: { href: "/14-roadmaps/04-prompt-engineer", label: "Ch 91 — Prompt Engineer (full guide)" },
+  chapter: { href: "/14-roadmaps/04-prompt-engineer", label: "Ch 106 — Prompt Engineer (full guide)" },
 };
 
 const FDE: RoadmapTrack = {
@@ -961,7 +961,7 @@ const FDE: RoadmapTrack = {
           label: "Backend to a professional standard",
           summary: "One language, deeply. Enough to be the only engineer in the room.",
           topics: ["API design and versioning", "Auth and sessions", "Background jobs", "Error handling and logging"],
-          ref: { href: "/03-nodejs/05-rest-best-practices", label: "Ch 26 — REST Best Practices" },
+          ref: { href: "/03-nodejs/05-rest-best-practices", label: "Ch 31 — REST Best Practices" },
         },
         {
           id: "fde-data-modelling",
@@ -1008,7 +1008,7 @@ const FDE: RoadmapTrack = {
           label: "SSO / SAML & enterprise auth",
           summary: "Their identity team decides whether your app ships.",
           topics: ["SAML and OIDC basics", "SCIM provisioning", "Role mapping", "Debugging a broken assertion"],
-          ref: { href: "/07-system-design/01-authentication", label: "Ch 44 — Authentication" },
+          ref: { href: "/07-system-design/01-authentication", label: "Ch 59 — Authentication" },
         },
         {
           id: "fde-constrained-env",
@@ -1031,14 +1031,14 @@ const FDE: RoadmapTrack = {
           label: "LLM APIs & structured output",
           summary: "Enough of the AI Engineer track to ship a real feature.",
           topics: ["Structured outputs", "Streaming", "Cost per request the customer will accept"],
-          ref: { href: "/14-roadmaps/02-ai-engineer", label: "Ch 89 — AI Engineer (stages 1-3)" },
+          ref: { href: "/14-roadmaps/02-ai-engineer", label: "Ch 104 — AI Engineer (stages 1-3)" },
         },
         {
           id: "fde-customer-rag",
           label: "RAG over customer documents",
           summary: "Their contracts, runbooks, and policies — with citations, because trust is the deliverable.",
           topics: ["Ingesting their formats", "Permissions-aware retrieval", "Citations", "Refusing when unsure"],
-          ref: { href: "/13-ai/04-rag", label: "Ch 80 — RAG Pipeline" },
+          ref: { href: "/13-ai/04-rag", label: "Ch 67 — RAG Pipeline" },
         },
         {
           id: "fde-customer-evals",
@@ -1132,7 +1132,7 @@ const FDE: RoadmapTrack = {
   ],
   chapter: {
     href: "/14-roadmaps/05-forward-deployed-engineer",
-    label: "Ch 92 — Forward Deployed Engineer (full guide)",
+    label: "Ch 107 — Forward Deployed Engineer (full guide)",
   },
 };
 
@@ -1164,7 +1164,7 @@ const DATA_ENGINEER: RoadmapTrack = {
           label: "Advanced SQL",
           summary: "Window functions and CTEs are the daily tools, not exotica.",
           topics: ["Window functions", "CTEs and recursive CTEs", "Set operations", "Query plans and indexes"],
-          ref: { href: "/05-mongodb/02-indexing", label: "Ch 38 — Indexing" },
+          ref: { href: "/05-mongodb/02-indexing", label: "Ch 43 — Indexing" },
         },
         {
           id: "de-dimensional",
@@ -1184,7 +1184,7 @@ const DATA_ENGINEER: RoadmapTrack = {
           kind: "recommended",
           summary: "Pick the store from the access pattern, not from familiarity.",
           topics: ["OLTP vs OLAP", "Document vs relational", "When a warehouse is the wrong answer"],
-          ref: { href: "/05-mongodb/05-sql-vs-nosql", label: "Ch 41 — SQL vs NoSQL" },
+          ref: { href: "/05-mongodb/05-sql-vs-nosql", label: "Ch 46 — SQL vs NoSQL" },
         },
       ],
     },
@@ -1360,7 +1360,7 @@ const DATA_ENGINEER: RoadmapTrack = {
     "Tests and a freshness SLA someone else could rely on",
     "A cost or runtime optimisation with numbers",
   ],
-  chapter: { href: "/14-roadmaps/06-data-engineer", label: "Ch 93 — Data Engineer (full guide)" },
+  chapter: { href: "/14-roadmaps/06-data-engineer", label: "Ch 108 — Data Engineer (full guide)" },
 };
 
 const MLOPS: RoadmapTrack = {
@@ -1496,7 +1496,7 @@ const MLOPS: RoadmapTrack = {
           topics: ["Break-even volume", "Utilisation assumptions", "Engineering time as a cost", "Compliance drivers"],
           ref: {
             href: "/13-ai/11-cost-latency-optimization",
-            label: "Ch 87 — Cost & Latency Optimization",
+            label: "Ch 74 — Cost & Latency Optimization",
           },
         },
       ],
@@ -1527,7 +1527,7 @@ const MLOPS: RoadmapTrack = {
           topics: ["Baseline comparison", "Tolerances that neither block everything nor nothing", "Blocking a merge"],
           ref: {
             href: "/13-ai/09-evaluation-hallucination",
-            label: "Ch 85 — Evaluation & Hallucination",
+            label: "Ch 72 — Evaluation & Hallucination",
           },
         },
         {
@@ -1593,7 +1593,7 @@ const MLOPS: RoadmapTrack = {
     "A cost-per-request number you reduced, with the method",
     "An incident write-up with the guardrail you added",
   ],
-  chapter: { href: "/14-roadmaps/07-mlops-engineer", label: "Ch 94 — MLOps / AI Platform (full guide)" },
+  chapter: { href: "/14-roadmaps/07-mlops-engineer", label: "Ch 109 — MLOps / AI Platform (full guide)" },
 };
 
 export const TRACKS: RoadmapTrack[] = [

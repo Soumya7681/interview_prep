@@ -1,4 +1,4 @@
-# Chapter 26 — REST API Best Practices
+# Chapter 31 — REST API Best Practices
 
 ## 📖 Definition
 
@@ -223,4 +223,4 @@ async function createOrder(req, res) {
 
 ---
 
-[← JWT](04-jwt-auth.md) | [Index](../README.md) | [Next: MVC Architecture →](06-mvc-architecture.md)
+[← JWT Authentication](04-jwt-auth.md) | [Index](../README.md) | [Next: MVC Architecture →](06-mvc-architecture.md)

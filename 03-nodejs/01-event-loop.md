@@ -1,4 +1,4 @@
-# Chapter 22 — The Event Loop
+# Chapter 27 — The Event Loop
 
 ## 📖 Definition
 
@@ -164,4 +164,4 @@ for (let i = 0; i < 8; i++) {
 
 ---
 
-[← React: Redux Toolkit](../02-react/11-redux-toolkit.md) | [Index](../README.md) | [Next: async/await →](02-async-await.md)
+[← Middleware, Testing & Alternatives](../16-redux/06-middleware-testing-alternatives.md) | [Index](../README.md) | [Next: async/await →](02-async-await.md)

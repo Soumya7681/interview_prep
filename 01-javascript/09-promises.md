@@ -176,4 +176,4 @@ console.log("4");
 
 ---
 
-[← Array Methods](08-array-methods.md) | [Index](../README.md) | [Next: Debounce & Throttle →](10-debounce-throttle.md)
+[← Array Methods](08-array-methods.md) | [Index](../README.md) | [Next: Debounce / Throttle →](10-debounce-throttle.md)

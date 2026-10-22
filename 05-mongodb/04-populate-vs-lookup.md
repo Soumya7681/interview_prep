@@ -1,4 +1,4 @@
-# Chapter 40 — `populate()` vs `$lookup`
+# Chapter 45 — `populate()` vs `$lookup`
 
 ## 📖 Definitions
 
@@ -196,4 +196,4 @@ Trade off: faster reads, harder updates (you must sync changes). Common in dashb
 
 ---
 
-[← Aggregation](03-aggregation.md) | [Index](../README.md) | [Next: SQL vs NoSQL →](05-sql-vs-nosql.md)
+[← Aggregation Pipeline](03-aggregation.md) | [Index](../README.md) | [Next: SQL vs NoSQL →](05-sql-vs-nosql.md)

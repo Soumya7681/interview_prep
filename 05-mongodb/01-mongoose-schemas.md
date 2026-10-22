@@ -1,4 +1,4 @@
-# Chapter 37 — Mongoose Schemas
+# Chapter 42 — Mongoose Schemas
 
 ## 📖 Definition
 
@@ -162,7 +162,7 @@ userSchema.index({ name: "text" });                              // text search
 userSchema.index({ tokenExpires: 1 }, { expireAfterSeconds: 0 }); // TTL
 ```
 
-See [Chapter 38 — Indexing](02-indexing.md) for full details.
+See [Chapter 43 — Indexing](02-indexing.md) for full details.
 
 ## 💻 Code Example — Discriminators (Polymorphism)
 
@@ -232,4 +232,4 @@ export class UsersService {
 
 ---
 
-[← NestJS: Swagger](../04-express-nestjs/05-swagger.md) | [Index](../README.md) | [Next: Indexing →](02-indexing.md)
+[← Swagger / OpenAPI](../04-express-nestjs/05-swagger.md) | [Index](../README.md) | [Next: Indexing →](02-indexing.md)

@@ -1,4 +1,4 @@
-# Chapter 79 — Embeddings & Vector Search
+# Chapter 66 — Embeddings & Vector Search
 
 ## 📖 Definition
 

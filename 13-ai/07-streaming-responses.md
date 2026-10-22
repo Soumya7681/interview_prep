@@ -1,4 +1,4 @@
-# Chapter 83 — Streaming Responses
+# Chapter 70 — Streaming Responses
 
 ## 📖 Definition
 

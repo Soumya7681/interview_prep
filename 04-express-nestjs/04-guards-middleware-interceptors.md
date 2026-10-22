@@ -1,4 +1,4 @@
-# Chapter 35 — Guards, Middleware, Interceptors, Pipes, Filters
+# Chapter 40 — Guards, Middleware, Interceptors, Pipes, Filters
 
 ## 📖 Overview
 
@@ -258,4 +258,4 @@ export class UserController {
 
 ---
 
-[← DTOs](03-dtos-validation.md) | [Index](../README.md) | [Next: Swagger →](05-swagger.md)
+[← DTOs & Validation](03-dtos-validation.md) | [Index](../README.md) | [Next: Swagger / OpenAPI →](05-swagger.md)

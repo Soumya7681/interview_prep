@@ -1,4 +1,4 @@
-# Chapter 43 — Backend Machine Coding Tasks
+# Chapter 58 — Backend Machine Coding Tasks
 
 ## 📖 What Interviewers Are Testing
 
@@ -384,4 +384,4 @@ curl -H "Authorization: Bearer $TOKEN" localhost:3000/api/items
 
 ---
 
-[← Frontend Tasks](01-frontend-tasks.md) | [Index](../README.md) | [Next: System Design (Authentication) →](../07-system-design/01-authentication.md)
+[← Frontend Tasks](01-frontend-tasks.md) | [Index](../README.md) | [Next: Authentication →](../07-system-design/01-authentication.md)

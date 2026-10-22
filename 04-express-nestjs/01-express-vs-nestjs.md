@@ -1,4 +1,4 @@
-# Chapter 32 — Express vs NestJS
+# Chapter 37 — Express vs NestJS
 
 ## 📖 Definitions
 
@@ -169,4 +169,4 @@ In Express you can do the same, but you build the harness yourself.
 
 ---
 
-[← Node: Rate Limiting](../03-nodejs/10-rate-limiting.md) | [Index](../README.md) | [Next: Dependency Injection →](02-dependency-injection.md)
+[← Rate Limiting](../03-nodejs/10-rate-limiting.md) | [Index](../README.md) | [Next: Dependency Injection →](02-dependency-injection.md)

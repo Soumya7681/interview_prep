@@ -1,4 +1,4 @@
-# Chapter 86 — AI Security
+# Chapter 73 — AI Security
 
 ## 📖 Definition
 

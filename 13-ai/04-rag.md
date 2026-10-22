@@ -1,4 +1,4 @@
-# Chapter 80 — RAG Pipeline
+# Chapter 67 — RAG Pipeline
 
 ## 📖 Definition
 
@@ -184,13 +184,13 @@ Note: citations and `output_config.format` cannot be combined — pick structure
 
 ## 🎯 Likely Interview Questions
 
-1. **What is RAG and why not just fine-tune?** — Retrieval injects fresh, private, citable facts at query time; fine-tuning teaches form and style, not facts (Chapter 84).
+1. **What is RAG and why not just fine-tune?** — Retrieval injects fresh, private, citable facts at query time; fine-tuning teaches form and style, not facts (Chapter 71).
 2. **Walk me through your RAG pipeline.** — Ingest: load, chunk, embed, index. Query: rewrite, retrieve hybrid, rerank, assemble numbered context, generate under a grounding rule, return citations.
 3. **The bot gives confidently wrong answers. How do you debug?** — First check retrieval in isolation: were the right chunks even returned? Retrieval failure looks exactly like model failure. Then check chunking, then the grounding instruction.
 4. **How do you stop it from answering when the docs do not cover the question?** — An explicit refusal contract in the system prompt, a similarity floor on retrieval, and a check that the answer cites at least one document.
 5. **Why rerank if you already have vector scores?** — Embedding similarity is topical; a reranker judges whether the passage actually *answers* the question. Retrieve 20, feed 4.
 6. **How do you keep the index in sync with the source of truth?** — Re-index on write inside a transaction (delete then insert per document), plus a scheduled reconciliation job for missed events.
-7. **How do you evaluate a RAG system?** — Separately: retrieval (recall@k, MRR on labelled queries) and generation (faithfulness to context, answer correctness). See Chapter 85.
+7. **How do you evaluate a RAG system?** — Separately: retrieval (recall@k, MRR on labelled queries) and generation (faithfulness to context, answer correctness). See Chapter 72.
 
 ---
 

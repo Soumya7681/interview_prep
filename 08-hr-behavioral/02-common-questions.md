@@ -1,4 +1,4 @@
-# Chapter 50 — Common HR & Behavioral Questions
+# Chapter 77 — Common HR & Behavioral Questions
 
 ## 📖 The Framework: STAR
 
@@ -138,4 +138,4 @@ Always have a number ready. Research **Glassdoor**, **LinkedIn Salary**, **level
 
 ---
 
-[← Self-Introduction](01-self-introduction.md) | [Index](../README.md) | [Next: Revision Sheet →](../09-revision-sheet.md)
+[← Self-Introduction](01-self-introduction.md) | [Index](../README.md) | [Next: TCS →](../12-company-questions/01-tcs.md)

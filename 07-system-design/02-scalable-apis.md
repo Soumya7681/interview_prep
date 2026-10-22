@@ -1,4 +1,4 @@
-# Chapter 45 — Scalable APIs
+# Chapter 60 — Scalable APIs
 
 ## 📖 Definition
 
@@ -127,7 +127,7 @@ Order.find({})
 ## 💻 Code Example — Pagination & Filtering at Scale
 
 ```js
-// Cursor pagination (Chapter 30) — required at scale
+// Cursor pagination (Chapter 35) — required at scale
 GET /messages?after=<id>&limit=20
 ```
 

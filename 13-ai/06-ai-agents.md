@@ -1,4 +1,4 @@
-# Chapter 82 — AI Agents & MCP
+# Chapter 69 — AI Agents & MCP
 
 ## 📖 Definition
 
@@ -21,7 +21,7 @@ Reach for the simplest tier that solves the problem:
 - **Chaining** — output of step N is input to step N+1 (outline → draft → edit).
 - **Routing** — a cheap classifier picks the specialist prompt or model.
 - **Parallelization** — fan out independent subtasks, then merge.
-- **Evaluator–optimizer** — generate, critique with a second call, revise (Chapter 85).
+- **Evaluator–optimizer** — generate, critique with a second call, revise (Chapter 72).
 
 ### Designing an agent's tool surface
 

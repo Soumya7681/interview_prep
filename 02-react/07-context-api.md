@@ -192,4 +192,4 @@ dispatch({ type: "ADD", item: { id: 1, name: "Book" } });
 
 ---
 
-[← Controlled/Uncontrolled](06-controlled-uncontrolled.md) | [Index](../README.md) | [Next: Custom Hooks →](08-custom-hooks.md)
+[← Controlled / Uncontrolled](06-controlled-uncontrolled.md) | [Index](../README.md) | [Next: Custom Hooks →](08-custom-hooks.md)

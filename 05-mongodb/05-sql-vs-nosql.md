@@ -1,4 +1,4 @@
-# Chapter 41 — SQL vs NoSQL
+# Chapter 46 — SQL vs NoSQL
 
 ## 📖 Definitions
 
@@ -184,4 +184,4 @@ try {
 
 ---
 
-[← populate / $lookup](04-populate-vs-lookup.md) | [Index](../README.md) | [Next: Frontend Machine Coding →](../06-machine-coding/01-frontend-tasks.md)
+[← populate vs $lookup](04-populate-vs-lookup.md) | [Index](../README.md) | [Next: TypeScript Essentials →](../15-mern-typescript/01-typescript-essentials.md)
