@@ -1,4 +1,4 @@
-# Chapter 70 — MERN Interview: Scenario & Debugging Questions
+# Chapter 71 — MERN Interview: Scenario & Debugging Questions
 
 ## 📖 Why Scenario Questions Matter
 

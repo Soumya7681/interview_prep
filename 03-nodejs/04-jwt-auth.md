@@ -1,4 +1,4 @@
-# Chapter 30 — JWT Authentication & Refresh Tokens
+# Chapter 31 — JWT Authentication & Refresh Tokens
 
 ## 📖 Definition
 

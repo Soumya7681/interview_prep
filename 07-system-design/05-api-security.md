@@ -1,4 +1,4 @@
-# Chapter 79 — API Security
+# Chapter 80 — API Security
 
 ## 📖 Goal
 
@@ -155,7 +155,7 @@ app.param("id", (req, res, next, val) => {
   next();
 });
 
-// File upload size — done by Multer (see Chapter 34)
+// File upload size — done by Multer (see Chapter 35)
 ```
 
 ## 💻 Code Example — Logging Without Secrets

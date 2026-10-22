@@ -1,4 +1,4 @@
-# Chapter 34 — File Uploads with AWS S3
+# Chapter 35 — File Uploads with AWS S3
 
 ## 📖 Definition
 

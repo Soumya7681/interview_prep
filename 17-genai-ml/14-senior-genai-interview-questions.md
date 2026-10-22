@@ -1,4 +1,4 @@
-# Chapter 104 — Senior GenAI / ML Rapid-Fire Q&A & Leadership Round
+# Chapter 105 — Senior GenAI / ML Rapid-Fire Q&A & Leadership Round
 
 ## 📖 How to Use This Chapter
 

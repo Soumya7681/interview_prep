@@ -34,10 +34,10 @@ The book is arranged as one path. Chapters are numbered in this order, and every
 
 | Part | Sections | Chapters |
 |------|----------|----------|
-| **1 · Core MERN stack** | JavaScript → React → Redux → Node.js → Express / NestJS → MongoDB | 1–54 |
-| **2 · Putting it together** | MERN Stack + TypeScript → MERN Interview | 55–72 |
-| **3 · Interview rounds** | Machine Coding → System Design → AI / LLM Engineering → GenAI & ML (Senior) → GenAI Interview → DSA & Coding → HR & Behavioral → Company-Specific Questions | 73–137 |
-| **4 · Revision & career** | Night-Before Revision, Documents & Q&A, Career Roadmaps | 138–146 |
+| **1 · Core MERN stack** | JavaScript → React → Redux → Node.js → Express / NestJS → MongoDB | 1–55 |
+| **2 · Putting it together** | MERN Stack + TypeScript → MERN Interview | 56–73 |
+| **3 · Interview rounds** | Machine Coding → System Design → AI / LLM Engineering → GenAI & ML (Senior) → GenAI Interview → DSA & Coding → HR & Behavioral → Company-Specific Questions | 74–138 |
+| **4 · Revision & career** | Night-Before Revision, Documents & Q&A, Career Roadmaps | 139–147 |
 
 ---
 

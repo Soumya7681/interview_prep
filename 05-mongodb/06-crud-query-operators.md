@@ -1,4 +1,4 @@
-# Chapter 43 — CRUD & Query Operators
+# Chapter 44 — CRUD & Query Operators
 
 ## 📖 Definition
 

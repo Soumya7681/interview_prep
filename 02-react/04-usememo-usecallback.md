@@ -1,4 +1,4 @@
-# Chapter 14 — `useMemo` vs `useCallback`
+# Chapter 15 — `useMemo` vs `useCallback`
 
 ## 📖 Definition
 

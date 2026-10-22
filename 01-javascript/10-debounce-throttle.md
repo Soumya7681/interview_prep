@@ -1,4 +1,4 @@
-# Chapter 10 — Debounce vs Throttle
+# Chapter 11 — Debounce vs Throttle
 
 ## 📖 Definition
 
@@ -190,4 +190,4 @@ window.addEventListener("mousemove", rafThrottle(updatePosition));
 
 ---
 
-[← Promises](09-promises.md) | [Index](../README.md) | [Next: Functional Components →](../02-react/01-functional-components.md)
+[← Event Loop & Task Queues](11-event-loop.md) | [Index](../README.md) | [Next: Functional Components →](../02-react/01-functional-components.md)

@@ -1,4 +1,4 @@
-# Chapter 73 — Frontend Machine Coding Tasks
+# Chapter 74 — Frontend Machine Coding Tasks
 
 ## 📖 What Interviewers Are Testing
 

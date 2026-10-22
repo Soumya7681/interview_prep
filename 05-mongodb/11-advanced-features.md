@@ -1,4 +1,4 @@
-# Chapter 52 — Advanced Features: Change Streams, Validation, Time Series & More
+# Chapter 53 — Advanced Features: Change Streams, Validation, Time Series & More
 
 ## 📖 Overview
 

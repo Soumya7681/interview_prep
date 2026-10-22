@@ -160,6 +160,8 @@ console.log("4");
 // Promises (microtasks) run BEFORE setTimeout (macrotasks).
 ```
 
+> For a visual, step-by-step explanation of why this happens, see [Chapter 10 — Event Loop & Task Queues](11-event-loop.md).
+
 ## 🌍 Real-World Impact
 
 - API parallelization in dashboards (`Promise.all` saves 60–80% of load time).
@@ -176,4 +178,4 @@ console.log("4");
 
 ---
 
-[← Array Methods](08-array-methods.md) | [Index](../README.md) | [Next: Debounce / Throttle →](10-debounce-throttle.md)
+[← Array Methods](08-array-methods.md) | [Index](../README.md) | [Next: Event Loop & Task Queues →](11-event-loop.md)

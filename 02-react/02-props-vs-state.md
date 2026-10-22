@@ -1,4 +1,4 @@
-# Chapter 12 — Props vs State
+# Chapter 13 — Props vs State
 
 ## 📖 Definition
 
@@ -156,7 +156,7 @@ function Page({ theme }) { return <Sidebar theme={theme} />; }
 function Sidebar({ theme }) { return <Menu theme={theme} />; }
 function Menu({ theme }) { return <span>{theme}</span>; }
 // theme is "drilled" through three components that don't use it.
-// Solution: Context API (Chapter 17).
+// Solution: Context API (Chapter 18).
 ```
 
 ## 🎯 Likely Interview Questions

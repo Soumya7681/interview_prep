@@ -1,4 +1,4 @@
-# Chapter 64 — MERN + TypeScript Interview Questions (Rapid-Fire)
+# Chapter 65 — MERN + TypeScript Interview Questions (Rapid-Fire)
 
 ## 📖 How to Use This Chapter
 

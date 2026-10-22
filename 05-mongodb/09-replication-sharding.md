@@ -1,4 +1,4 @@
-# Chapter 51 — Replication & Sharding
+# Chapter 52 — Replication & Sharding
 
 ## 📖 Definitions
 

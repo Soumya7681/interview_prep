@@ -1,4 +1,4 @@
-# Chapter 75 — Authentication Architecture
+# Chapter 76 — Authentication Architecture
 
 ## 📖 Definition
 
@@ -92,7 +92,7 @@ app.post("/auth/:provider", async (req, res) => {
   const fn = providers[req.params.provider];
   if (!fn) return res.status(404).end();
   const user = await fn(req.body);
-  // Issue tokens as in Chapter 30
+  // Issue tokens as in Chapter 31
 });
 ```
 

@@ -1,4 +1,4 @@
-# Chapter 61 — Full-Stack Feature Walkthrough: Tasks CRUD
+# Chapter 62 — Full-Stack Feature Walkthrough: Tasks CRUD
 
 ## 📖 What This Chapter Does
 

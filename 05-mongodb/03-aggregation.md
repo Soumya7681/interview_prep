@@ -1,4 +1,4 @@
-# Chapter 47 — Aggregation Pipeline
+# Chapter 48 — Aggregation Pipeline
 
 ## 📖 Definition
 

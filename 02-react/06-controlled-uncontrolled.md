@@ -1,4 +1,4 @@
-# Chapter 16 — Controlled vs Uncontrolled Components
+# Chapter 17 — Controlled vs Uncontrolled Components
 
 ## 📖 Definition
 

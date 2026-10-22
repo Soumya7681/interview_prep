@@ -1,4 +1,4 @@
-# Chapter 67 — MERN Interview: React & Redux Questions
+# Chapter 68 — MERN Interview: React & Redux Questions
 
 ## 📖 How to Use This Chapter
 

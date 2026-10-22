@@ -1,4 +1,4 @@
-# Chapter 72 — MERN Interview: Git, Agile, Testing, Deployment & Team Questions
+# Chapter 73 — MERN Interview: Git, Agile, Testing, Deployment & Team Questions
 
 ## 📖 Why These Questions Matter
 

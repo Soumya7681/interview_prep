@@ -1,4 +1,4 @@
-# Chapter 45 — Mongoose Schemas
+# Chapter 46 — Mongoose Schemas
 
 ## 📖 Definition
 
@@ -162,7 +162,7 @@ userSchema.index({ name: "text" });                              // text search
 userSchema.index({ tokenExpires: 1 }, { expireAfterSeconds: 0 }); // TTL
 ```
 
-See [Chapter 46 — Indexing](02-indexing.md) for full details.
+See [Chapter 47 — Indexing](02-indexing.md) for full details.
 
 ## 💻 Code Example — Discriminators (Polymorphism)
 

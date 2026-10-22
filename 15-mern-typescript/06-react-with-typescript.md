@@ -1,4 +1,4 @@
-# Chapter 60 — React with TypeScript
+# Chapter 61 — React with TypeScript
 
 ## 📖 Definition
 

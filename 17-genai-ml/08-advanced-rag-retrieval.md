@@ -1,4 +1,4 @@
-# Chapter 98 — Advanced RAG & Retrieval at Scale
+# Chapter 99 — Advanced RAG & Retrieval at Scale
 
 ## 📖 Definition
 

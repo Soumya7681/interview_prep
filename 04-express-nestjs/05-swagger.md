@@ -1,4 +1,4 @@
-# Chapter 41 — Swagger / OpenAPI in NestJS
+# Chapter 42 — Swagger / OpenAPI in NestJS
 
 ## 📖 Definition
 

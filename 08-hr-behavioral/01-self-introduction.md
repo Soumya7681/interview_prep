@@ -1,4 +1,4 @@
-# Chapter 113 — Self-Introduction
+# Chapter 114 — Self-Introduction
 
 ## 📖 Why It Matters
 

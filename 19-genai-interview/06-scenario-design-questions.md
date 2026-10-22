@@ -1,4 +1,4 @@
-# Chapter 110 — GenAI Interview: Scenario & Design Questions
+# Chapter 111 — GenAI Interview: Scenario & Design Questions
 
 ## 📖 How to Answer Scenario Questions
 

@@ -1,4 +1,4 @@
-# Chapter 65 — MERN Interview: Self-Introduction & Project Questions
+# Chapter 66 — MERN Interview: Self-Introduction & Project Questions
 
 ## 📖 Why This Chapter Comes First
 

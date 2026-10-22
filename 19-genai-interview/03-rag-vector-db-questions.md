@@ -1,4 +1,4 @@
-# Chapter 107 — GenAI Interview: RAG & Vector Database Questions
+# Chapter 108 — GenAI Interview: RAG & Vector Database Questions
 
 ## 📖 How to Use This Chapter
 

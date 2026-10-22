@@ -1,4 +1,4 @@
-# Chapter 33 — Error Handling
+# Chapter 34 — Error Handling
 
 ## 📖 Definition
 

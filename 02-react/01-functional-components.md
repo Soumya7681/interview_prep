@@ -1,4 +1,4 @@
-# Chapter 11 — Functional Components
+# Chapter 12 — Functional Components
 
 ## 📖 Definition
 

@@ -1,4 +1,4 @@
-# Chapter 42 — SQL vs NoSQL
+# Chapter 43 — SQL vs NoSQL
 
 ## 📖 Definitions
 

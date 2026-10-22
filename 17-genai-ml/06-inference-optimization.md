@@ -1,4 +1,4 @@
-# Chapter 96 — LLM Inference & Serving Optimisation
+# Chapter 97 — LLM Inference & Serving Optimisation
 
 ## 📖 Definition
 

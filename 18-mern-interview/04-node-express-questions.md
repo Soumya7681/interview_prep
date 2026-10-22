@@ -1,4 +1,4 @@
-# Chapter 68 — MERN Interview: Node.js & Express Questions
+# Chapter 69 — MERN Interview: Node.js & Express Questions
 
 ## 📖 How to Use This Chapter
 

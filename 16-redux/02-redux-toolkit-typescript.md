@@ -1,4 +1,4 @@
-# Chapter 22 — Redux Toolkit with TypeScript
+# Chapter 23 — Redux Toolkit with TypeScript
 
 ## 📖 Definitions
 
@@ -122,7 +122,7 @@ export const store = configureStore({
   reducer: {
     cart: cartReducer,
     auth: authReducer,
-    [api.reducerPath]: api.reducer,          // RTK Query cache (Chapter 24)
+    [api.reducerPath]: api.reducer,          // RTK Query cache (Chapter 25)
   },
   middleware: (getDefault) => getDefault().concat(api.middleware),
   devTools: import.meta.env.DEV,

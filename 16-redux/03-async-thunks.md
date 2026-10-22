@@ -1,4 +1,4 @@
-# Chapter 23 — Async Logic with `createAsyncThunk`
+# Chapter 24 — Async Logic with `createAsyncThunk`
 
 ## 📖 Definition
 
@@ -218,7 +218,7 @@ const uiSlice = createSlice({
 |----------|----------|
 | `createAsyncThunk` | One-off async flows: login, checkout, file upload, anything with custom logic |
 | **RTK Query** (next chapter) | Fetching & caching server data (lists, details, CRUD) — preferred for data fetching |
-| Listener middleware | "When action X happens, do Y" — side effects reacting to actions (Chapter 26) |
+| Listener middleware | "When action X happens, do Y" — side effects reacting to actions (Chapter 27) |
 | Redux-Saga | Complex long-running workflows with generators; legacy codebases |
 
 ## 🌍 Real-World Impact

@@ -1,4 +1,4 @@
-# Chapter 77 — Caching
+# Chapter 78 — Caching
 
 ## 📖 Definition
 

@@ -1,4 +1,4 @@
-# Chapter 69 — MERN Interview: MongoDB & Mongoose Questions
+# Chapter 70 — MERN Interview: MongoDB & Mongoose Questions
 
 ## 📖 How to Use This Chapter
 

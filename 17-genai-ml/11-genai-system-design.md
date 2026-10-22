@@ -1,4 +1,4 @@
-# Chapter 101 — GenAI System Design Interviews
+# Chapter 102 — GenAI System Design Interviews
 
 ## 📖 What This Round Tests
 

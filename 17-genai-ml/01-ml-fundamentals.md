@@ -1,4 +1,4 @@
-# Chapter 91 — ML Fundamentals for Senior Interviews
+# Chapter 92 — ML Fundamentals for Senior Interviews
 
 ## 📖 Definition
 

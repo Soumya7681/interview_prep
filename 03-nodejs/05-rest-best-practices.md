@@ -1,4 +1,4 @@
-# Chapter 31 — REST API Best Practices
+# Chapter 32 — REST API Best Practices
 
 ## 📖 Definition
 

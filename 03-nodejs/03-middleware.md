@@ -1,4 +1,4 @@
-# Chapter 29 — Middleware
+# Chapter 30 — Middleware
 
 ## 📖 Definition
 
@@ -172,7 +172,7 @@ app.use(errorHandler);
 
 - Middleware separates **cross-cutting concerns** from business logic.
 - Order matters — `helmet` and `cors` should come first; error handlers last.
-- In NestJS, the same pattern is reinforced via **guards**, **interceptors**, and **pipes** (see Chapter 40).
+- In NestJS, the same pattern is reinforced via **guards**, **interceptors**, and **pipes** (see Chapter 41).
 
 ## 🎯 Likely Interview Questions
 

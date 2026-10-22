@@ -1,4 +1,4 @@
-# Chapter 13 — `useEffect` and the Component Lifecycle
+# Chapter 14 — `useEffect` and the Component Lifecycle
 
 ## 📖 Definition
 

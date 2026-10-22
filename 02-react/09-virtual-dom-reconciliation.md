@@ -1,4 +1,4 @@
-# Chapter 19 — Virtual DOM & Reconciliation
+# Chapter 20 — Virtual DOM & Reconciliation
 
 ## 📖 Definitions
 

@@ -1,4 +1,4 @@
-# Chapter 53 — MongoDB Query Practice Problems (with Solutions)
+# Chapter 54 — MongoDB Query Practice Problems (with Solutions)
 
 ## 📖 How to Use This Chapter
 

@@ -1,4 +1,4 @@
-# Chapter 35 — Pagination
+# Chapter 36 — Pagination
 
 ## 📖 Definition
 

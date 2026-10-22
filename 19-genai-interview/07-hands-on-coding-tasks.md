@@ -1,4 +1,4 @@
-# Chapter 111 — GenAI Interview: Hands-On Coding Tasks (with Solutions)
+# Chapter 112 — GenAI Interview: Hands-On Coding Tasks (with Solutions)
 
 ## 📖 What to Expect
 

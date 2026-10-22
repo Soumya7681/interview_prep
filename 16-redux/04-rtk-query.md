@@ -1,4 +1,4 @@
-# Chapter 24 — RTK Query with TypeScript
+# Chapter 25 — RTK Query with TypeScript
 
 ## 📖 Definition
 
@@ -88,7 +88,7 @@ export const {
 } = api;
 ```
 
-Register it in the store (Chapter 22): add `[api.reducerPath]: api.reducer` and `.concat(api.middleware)`. Call `setupListeners(store.dispatch)` once to enable `refetchOnFocus` / `refetchOnReconnect`.
+Register it in the store (Chapter 23): add `[api.reducerPath]: api.reducer` and `.concat(api.middleware)`. Call `setupListeners(store.dispatch)` once to enable `refetchOnFocus` / `refetchOnReconnect`.
 
 ## 🔍 How Tags Work
 

@@ -1,4 +1,4 @@
-# Chapter 44 — Data Modelling & Schema Design Patterns
+# Chapter 45 — Data Modelling & Schema Design Patterns
 
 ## 📖 Definition
 

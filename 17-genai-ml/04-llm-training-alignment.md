@@ -1,4 +1,4 @@
-# Chapter 94 — LLM Pretraining, Scaling & Alignment
+# Chapter 95 — LLM Pretraining, Scaling & Alignment
 
 ## 📖 Definition
 

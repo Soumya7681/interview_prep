@@ -1,4 +1,4 @@
-# Chapter 26 — Middleware, Persistence, Testing & When to Use Redux
+# Chapter 27 — Middleware, Persistence, Testing & When to Use Redux
 
 ## 📖 Definitions
 

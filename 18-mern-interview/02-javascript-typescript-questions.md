@@ -1,4 +1,4 @@
-# Chapter 66 — MERN Interview: JavaScript & TypeScript Questions
+# Chapter 67 — MERN Interview: JavaScript & TypeScript Questions
 
 ## 📖 How to Use This Chapter
 

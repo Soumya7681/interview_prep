@@ -1,4 +1,4 @@
-# Chapter 105 — GenAI Interview: Self-Introduction & Project Questions
+# Chapter 106 — GenAI Interview: Self-Introduction & Project Questions
 
 ## 📖 Why This Chapter Comes First
 

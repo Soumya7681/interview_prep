@@ -1,4 +1,4 @@
-# Chapter 28 — Promises & `async`/`await` in Node
+# Chapter 29 — Promises & `async`/`await` in Node
 
 ## 📖 Definition
 

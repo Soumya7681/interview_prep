@@ -1,4 +1,4 @@
-# Chapter 21 — Redux Core Concepts
+# Chapter 22 — Redux Core Concepts
 
 ## 📖 Definition
 

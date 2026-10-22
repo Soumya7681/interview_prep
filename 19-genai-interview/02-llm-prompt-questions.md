@@ -1,4 +1,4 @@
-# Chapter 106 — GenAI Interview: LLM Basics & Prompt Engineering Questions
+# Chapter 107 — GenAI Interview: LLM Basics & Prompt Engineering Questions
 
 ## 📖 How to Use This Chapter
 

@@ -1,4 +1,4 @@
-# Chapter 46 — MongoDB Indexing
+# Chapter 47 — MongoDB Indexing
 
 ## 📖 Definition
 

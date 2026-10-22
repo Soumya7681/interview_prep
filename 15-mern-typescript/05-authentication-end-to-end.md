@@ -1,4 +1,4 @@
-# Chapter 59 — Authentication End-to-End (Express + Mongo + React/Redux)
+# Chapter 60 — Authentication End-to-End (Express + Mongo + React/Redux)
 
 ## 📖 Definition
 

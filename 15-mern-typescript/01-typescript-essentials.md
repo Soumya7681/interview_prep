@@ -1,4 +1,4 @@
-# Chapter 55 — TypeScript Essentials for MERN
+# Chapter 56 — TypeScript Essentials for MERN
 
 ## 📖 Definition
 

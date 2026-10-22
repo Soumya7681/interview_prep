@@ -1,4 +1,4 @@
-# Chapter 97 — Embeddings, Multimodal & Diffusion Models
+# Chapter 98 — Embeddings, Multimodal & Diffusion Models
 
 ## 📖 Definitions
 

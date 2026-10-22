@@ -1,4 +1,4 @@
-# Chapter 48 — `populate()` vs `$lookup`
+# Chapter 49 — `populate()` vs `$lookup`
 
 ## 📖 Definitions
 

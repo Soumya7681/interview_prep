@@ -1,4 +1,4 @@
-# Chapter 27 — The Event Loop
+# Chapter 28 — The Event Loop
 
 ## 📖 Definition
 

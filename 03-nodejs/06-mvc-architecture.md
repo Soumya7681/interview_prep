@@ -1,4 +1,4 @@
-# Chapter 32 — MVC Architecture (and Service Layer)
+# Chapter 33 — MVC Architecture (and Service Layer)
 
 ## 📖 Definition
 
@@ -217,7 +217,7 @@ export class UserController {
 }
 ```
 
-NestJS enforces this layering at the framework level — see Chapter 37+.
+NestJS enforces this layering at the framework level — see Chapter 38+.
 
 ## 🌍 Real-World Impact
 

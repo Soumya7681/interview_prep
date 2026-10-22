@@ -1,4 +1,4 @@
-# Chapter 95 — Fine-Tuning, LoRA & Parameter-Efficient Methods
+# Chapter 96 — Fine-Tuning, LoRA & Parameter-Efficient Methods
 
 ## 📖 Definition
 

@@ -1,4 +1,4 @@
-# Chapter 25 — Selectors, Normalised State & Performance
+# Chapter 26 — Selectors, Normalised State & Performance
 
 ## 📖 Definitions
 

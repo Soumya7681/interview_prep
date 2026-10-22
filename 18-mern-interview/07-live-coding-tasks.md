@@ -1,4 +1,4 @@
-# Chapter 71 — MERN Interview: Live Coding Tasks (with Solutions)
+# Chapter 72 — MERN Interview: Live Coding Tasks (with Solutions)
 
 ## 📖 How to Approach Live Coding
 

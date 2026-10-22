@@ -1,4 +1,4 @@
-# Chapter 92 — Deep Learning & Training Dynamics
+# Chapter 93 — Deep Learning & Training Dynamics
 
 ## 📖 Definition
 

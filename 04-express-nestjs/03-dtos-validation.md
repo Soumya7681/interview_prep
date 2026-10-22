@@ -1,4 +1,4 @@
-# Chapter 39 — DTOs and Validation
+# Chapter 40 — DTOs and Validation
 
 ## 📖 Definition
 

@@ -2988,3 +2988,22 @@ svg.rm-detail-go { width: 15px; height: 15px; }
 .dsa-row-caret { margin-top: 3px; }
 .dsa-overall { box-shadow: var(--shadow-sm); }
 .dsa-row.is-done .dsa-row-label { color: var(--text-muted); }
+
+/* Event-loop diagrams (inline SVG in markdown). Colours come from theme
+   tokens so the figures follow light/dark mode. */
+.md figure.evd { margin: 28px 0; padding: 16px; border: 1px solid var(--border); border-radius: var(--r-lg); background: var(--bg-subtle); }
+.md figure.evd svg { display: block; width: 100%; height: auto; }
+.md figure.evd figcaption { margin-top: 10px; font-size: 14px; color: var(--text-muted); text-align: center; }
+.evd text { fill: var(--text); font: 600 13px/1.2 ui-sans-serif, system-ui, sans-serif; }
+.evd text.t-title { font-size: 15px; font-weight: 700; }
+.evd text.t-small { font-size: 11.5px; font-weight: 500; fill: var(--text-soft); }
+.evd .panel { fill: var(--bg-elev); stroke: var(--border-strong); stroke-width: 1.5; }
+.evd .stack { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.5; }
+.evd .micro { fill: var(--ok-soft); stroke: var(--ok); stroke-width: 1.5; }
+.evd .macro { fill: color-mix(in srgb, var(--warn) 14%, var(--bg-elev)); stroke: var(--warn); stroke-width: 1.5; }
+.evd .api { fill: color-mix(in srgb, #2563eb 12%, var(--bg-elev)); stroke: #2563eb; stroke-width: 1.5; }
+.evd .loop { fill: var(--bg-elev); stroke: var(--accent); stroke-width: 2.5; stroke-dasharray: 6 5; }
+.evd .arrow { fill: none; stroke: var(--text-muted); stroke-width: 2; }
+.evd .arrow-accent { fill: none; stroke: var(--accent); stroke-width: 2.5; }
+.evd .head { fill: var(--text-muted); }
+.evd .head-accent { fill: var(--accent); }

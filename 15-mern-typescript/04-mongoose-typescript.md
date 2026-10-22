@@ -1,4 +1,4 @@
-# Chapter 58 — Mongoose with TypeScript
+# Chapter 59 — Mongoose with TypeScript
 
 ## 📖 Definition
 
