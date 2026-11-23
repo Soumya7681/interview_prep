@@ -20,7 +20,7 @@
 - **System Design & Architecture:** Real-world examples of microservices, database indexing, and scaling.
 - **Company-Specific Tracks:** Exact questions from recent hiring cycles at 23 companies including Google, Meta, Amazon, TCS, Infosys, and more.
 - **200+ DSA Questions:** An interactive Data Structures and Algorithms tracking checklist.
-- **Career Roadmaps:** A dedicated `/roadmaps` area with interactive, stage-by-stage maps for six in-demand roles — AI engineer, ML engineer, prompt engineer, forward deployed engineer (FDE), data engineer and MLOps — with per-topic progress tracking and a long-form guide chapter behind each track.
+- **Career Roadmaps:** A dedicated `/roadmaps` area with interactive, stage-by-stage maps for in-demand roles — AI engineer, ML engineer, prompt engineer, forward deployed engineer (FDE), data engineer, MLOps and DevOps — with per-topic progress tracking and a long-form guide chapter behind each track.
 - **SEO & Performance:** Fully static generated (SSG), mobile-responsive, JSON-LD schema injected, and blazing fast.
 
 Every technical concept across the curriculum strictly follows the same pedagogical pattern:
@@ -37,7 +37,8 @@ The book is arranged as one path. Chapters are numbered in this order, and every
 | **1 · Core MERN stack** | JavaScript → React → Redux → Node.js → Express / NestJS → MongoDB | 1–55 |
 | **2 · Putting it together** | MERN Stack + TypeScript → MERN Interview | 56–73 |
 | **3 · Interview rounds** | Machine Coding → System Design → AI / LLM Engineering → GenAI & ML (Senior) → GenAI Interview → DSA & Coding → HR & Behavioral → Company-Specific Questions | 74–138 |
-| **4 · Revision & career** | Night-Before Revision, Documents & Q&A, Career Roadmaps | 139–147 |
+| **4 · Revision & career** | Night-Before Revision, Documents & Q&A, Career Roadmaps | 139–148 |
+| **5 · DevOps** | DevOps Fundamentals → Linux → Git → Docker → Kubernetes → CI/CD → Terraform/Ansible → AWS → Monitoring → DevSecOps → SRE/Platform → Scenarios → Rapid-Fire Q&A → 5 Projects | 149–162 |
 
 ---
 

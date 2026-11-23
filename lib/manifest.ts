@@ -275,6 +275,28 @@ export const MANIFEST: Section[] = [
       { num: "145", file: "05-forward-deployed-engineer.md", title: "Forward Deployed Engineer" },
       { num: "146", file: "06-data-engineer.md",             title: "Data Engineer" },
       { num: "147", file: "07-mlops-engineer.md",            title: "MLOps / AI Platform" },
+      { num: "148", file: "08-devops-engineer.md",           title: "DevOps Engineer" },
+    ],
+  },
+  // ── Part 5 · DevOps interview prep ──
+  {
+    title: "DevOps",
+    folder: "20-devops",
+    chapters: [
+      { num: "149", file: "01-devops-fundamentals.md",      title: "DevOps Fundamentals" },
+      { num: "150", file: "02-linux-networking.md",         title: "Linux & Networking" },
+      { num: "151", file: "03-git-branching.md",            title: "Git & Branching" },
+      { num: "152", file: "04-docker.md",                   title: "Docker & Containers" },
+      { num: "153", file: "05-kubernetes.md",               title: "Kubernetes" },
+      { num: "154", file: "06-cicd-pipelines.md",           title: "CI/CD Pipelines & GitOps" },
+      { num: "155", file: "07-terraform-ansible.md",        title: "Terraform & Ansible (IaC)" },
+      { num: "156", file: "08-aws-cloud.md",                title: "AWS & Cloud" },
+      { num: "157", file: "09-monitoring-observability.md", title: "Monitoring & Observability" },
+      { num: "158", file: "10-devsecops-secrets.md",        title: "DevSecOps & Secrets" },
+      { num: "159", file: "11-sre-platform-aiops.md",       title: "SRE, Platform Engineering & AIOps" },
+      { num: "160", file: "12-scenario-troubleshooting.md", title: "Scenario & Troubleshooting" },
+      { num: "161", file: "13-devops-rapid-fire-qa.md",     title: "DevOps Rapid-Fire Q&A" },
+      { num: "162", file: "14-practice-projects.md",        title: "5 Practice Projects" },
     ],
   },
 ];

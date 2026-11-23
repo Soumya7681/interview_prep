@@ -32,6 +32,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-linux",
             label: "Linux administration",
+            ref: { href: "/20-devops/02-linux-networking", label: "Ch 150 — Linux & Networking" },
             summary:
               "The interview will hand you a box that is misbehaving and watch how you investigate.",
             topics: [
@@ -44,6 +45,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-networking",
             label: "Networking for operators",
+            ref: { href: "/20-devops/02-linux-networking", label: "Ch 150 — Linux & Networking" },
             summary:
               "Most production outages are DNS, TLS, or a firewall rule. Know all three cold.",
             topics: [
@@ -68,6 +70,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-git",
             label: "Git and branching strategy",
+            ref: { href: "/20-devops/03-git-branching", label: "Ch 151 — Git & Branching" },
             summary:
               "You will own the branching model, and be asked to defend it.",
             topics: [
@@ -80,6 +83,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-containers",
             label: "Containers",
+            ref: { href: "/20-devops/04-docker", label: "Ch 152 — Docker & Containers" },
             summary:
               "Namespaces and cgroups, not just docker run. The internals get asked at senior level.",
             topics: [
@@ -102,6 +106,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-terraform",
             label: "Terraform / OpenTofu",
+            ref: { href: "/20-devops/07-terraform-ansible", label: "Ch 155 — Terraform & Ansible" },
             summary:
               "The default answer for provisioning. State management is where teams get hurt.",
             topics: [
@@ -114,6 +119,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-config",
             label: "Configuration management",
+            ref: { href: "/20-devops/07-terraform-ansible", label: "Ch 155 — Terraform & Ansible" },
             summary:
               "Ansible remains everywhere, especially in enterprises with long-lived servers.",
             topics: [
@@ -126,6 +132,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-cloud",
             label: "One cloud, properly",
+            ref: { href: "/20-devops/08-aws-cloud", label: "Ch 156 — AWS & Cloud" },
             summary:
               "Depth in one beats shallow familiarity with three. AWS is the safest first choice.",
             topics: [
@@ -138,6 +145,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-images",
             label: "Golden images and packaging",
+            ref: { href: "/20-devops/07-terraform-ansible", label: "Ch 155 — Terraform & Ansible" },
             kind: "recommended",
             summary:
               "Baking images shifts work from boot time to build time and makes rollout predictable.",
@@ -173,6 +181,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-ci",
             label: "Continuous integration",
+            ref: { href: "/20-devops/06-cicd-pipelines", label: "Ch 154 — CI/CD Pipelines & GitOps" },
             summary:
               "Fast, trustworthy builds. A slow pipeline is a pipeline people route around.",
             topics: [
@@ -185,6 +194,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-cd",
             label: "Deployment strategies",
+            ref: { href: "/20-devops/06-cicd-pipelines", label: "Ch 154 — CI/CD Pipelines & GitOps" },
             summary:
               "Blue/green, canary and rollback — the vocabulary of every deployment discussion.",
             topics: [
@@ -197,6 +207,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-gitops",
             label: "GitOps",
+            ref: { href: "/20-devops/06-cicd-pipelines", label: "Ch 154 — CI/CD Pipelines & GitOps" },
             summary:
               "Argo CD and Flux made the cluster state a pull request. Now the standard for Kubernetes.",
             topics: [
@@ -221,6 +232,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-testing",
             label: "Testing infrastructure",
+            ref: { href: "/20-devops/07-terraform-ansible", label: "Ch 155 — Terraform & Ansible" },
             kind: "recommended",
             summary:
               "Infrastructure code needs tests too, and few candidates can describe how.",
@@ -244,6 +256,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-k8s-core",
             label: "Kubernetes fundamentals",
+            ref: { href: "/20-devops/05-kubernetes", label: "Ch 153 — Kubernetes" },
             summary:
               "Pods, deployments, services — and the reconciliation loop that ties them together.",
             topics: [
@@ -256,6 +269,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-k8s-ops",
             label: "Operating clusters",
+            ref: { href: "/20-devops/05-kubernetes", label: "Ch 153 — Kubernetes" },
             summary:
               "Scheduling, resources and eviction — the causes of most cluster incidents.",
             topics: [
@@ -268,6 +282,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-helm",
             label: "Packaging and templating",
+            ref: { href: "/20-devops/05-kubernetes", label: "Ch 153 — Kubernetes" },
             summary:
               "Helm or Kustomize, and a clear view of when templating has gone too far.",
             topics: [
@@ -280,6 +295,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-k8s-net",
             label: "Cluster networking and security",
+            ref: { href: "/20-devops/05-kubernetes", label: "Ch 153 — Kubernetes" },
             summary:
               "Network policy and RBAC are the two things auditors always ask about.",
             topics: [
@@ -292,6 +308,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-k8s-debug",
             label: "Debugging Kubernetes",
+            ref: { href: "/20-devops/05-kubernetes", label: "Ch 153 — Kubernetes" },
             summary:
               "'The pod is CrashLoopBackOff, what do you do' is the single most common question.",
             topics: [
@@ -314,6 +331,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-monitoring",
             label: "Metrics and dashboards",
+            ref: { href: "/20-devops/09-monitoring-observability", label: "Ch 157 — Monitoring & Observability" },
             summary:
               "Prometheus and Grafana are close to universal. PromQL literacy is expected.",
             topics: [
@@ -326,6 +344,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-logging",
             label: "Logs and tracing",
+            ref: { href: "/20-devops/09-monitoring-observability", label: "Ch 157 — Monitoring & Observability" },
             summary:
               "Correlating a trace, a log line and a metric spike is the practical skill.",
             topics: [
@@ -338,6 +357,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-alerting",
             label: "Alerting and on-call",
+            ref: { href: "/20-devops/09-monitoring-observability", label: "Ch 157 — Monitoring & Observability" },
             summary:
               "Alert fatigue is the failure mode. Interviewers ask how you would reduce it.",
             topics: [
@@ -350,6 +370,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-incident",
             label: "Incident response",
+            ref: { href: "/20-devops/11-sre-platform-aiops", label: "Ch 159 — SRE, Platform Engineering & AIOps" },
             summary:
               "A structured incident story is the strongest answer in a DevOps behavioural round.",
             topics: [
@@ -362,6 +383,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
           {
             id: "do-interview",
             label: "Interview preparation",
+            ref: { href: "/20-devops/13-devops-rapid-fire-qa", label: "Ch 161 — DevOps Rapid-Fire Q&A" },
             summary:
               "Expect a scenario round, a live troubleshooting round, and IaC code review.",
             topics: [
@@ -391,6 +413,7 @@ export const PLATFORM_TRACKS: RoadmapTrack[] = [
       "A postmortem from a failure drill you ran on purpose",
       "A Kubernetes debugging write-up with the actual commands used",
     ],
+    chapter: { href: "/14-roadmaps/08-devops-engineer", label: "Ch 148 — DevOps Engineer (full guide)" },
   },
 
   {
