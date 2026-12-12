@@ -81,7 +81,7 @@ function firstHrefOf(folder: string, file: string) {
 const ROUNDS: Array<{ name: string; checks: string; sections: string[] }> = [
   { name: "Fundamentals", checks: "Can you explain the language, not just use it?", sections: ["JavaScript"] },
   { name: "Frontend", checks: "Hooks, rendering, Redux state, and a component built live.", sections: ["React", "Redux", "Machine Coding"] },
-  { name: "Backend", checks: "APIs, auth, data modelling, and a typed MERN feature end to end.", sections: ["Node.js", "Express / NestJS", "MongoDB", "MERN Stack + TypeScript", "MERN Interview"] },
+  { name: "Backend", checks: "APIs, auth, data modelling, and a typed MERN feature end to end.", sections: ["Node.js", "Express / NestJS", "MongoDB", "SQL", "MERN Stack + TypeScript", "MERN Interview"] },
   { name: "System design", checks: "Trade-offs at scale, out loud, on a whiteboard.", sections: ["System Design", "AI / LLM Engineering", "GenAI & ML (Senior)", "GenAI Interview"] },
   { name: "Coding", checks: "Problem solving under a timer.", sections: ["DSA & Coding"] },
   { name: "HR", checks: "Your story, conflicts, and why this company.", sections: ["HR & Behavioral"] },

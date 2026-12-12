@@ -841,6 +841,16 @@ body.has-drawer-open { overflow: hidden; }
 .md blockquote p { color: inherit; }
 .md blockquote p:last-child { margin-bottom: 0; }
 
+.md details {
+  margin: 0 0 24px;
+  padding: 10px 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+}
+.md summary { font-weight: 600; color: var(--accent); }
+.md details[open] summary { margin-bottom: 12px; }
+.md details > :last-child { margin-bottom: 0; }
+
 .md code {
   font-family: var(--font-mono);
   font-size: 0.86em;

@@ -299,6 +299,27 @@ export const MANIFEST: Section[] = [
       { num: "162", file: "14-practice-projects.md",        title: "5 Practice Projects" },
     ],
   },
+  // ── Part 6 · SQL, beginner to expert ──
+  {
+    title: "SQL",
+    folder: "21-sql",
+    chapters: [
+      { num: "163", file: "01-sql-fundamentals.md", title: "SQL Fundamentals & Sample Data" },
+      { num: "164", file: "02-select-filtering-sorting.md", title: "SELECT, Filtering & Sorting" },
+      { num: "165", file: "03-functions-case-dates.md", title: "Functions, CASE & Dates" },
+      { num: "166", file: "04-aggregation-group-by.md", title: "Aggregation & GROUP BY" },
+      { num: "167", file: "05-joins.md", title: "Joins" },
+      { num: "168", file: "06-subqueries-ctes-set-operators.md", title: "Subqueries, CTEs & Set Operators" },
+      { num: "169", file: "07-data-modification-constraints.md", title: "Data Changes & Constraints" },
+      { num: "170", file: "08-schema-design-normalization.md", title: "Schema Design & Normalization" },
+      { num: "171", file: "09-window-functions.md", title: "Window Functions" },
+      { num: "172", file: "10-indexing-query-optimization.md", title: "Indexing & Query Optimization" },
+      { num: "173", file: "11-transactions-concurrency.md", title: "Transactions & Concurrency" },
+      { num: "174", file: "12-advanced-sql.md", title: "Expert SQL, Scaling & Security" },
+      { num: "175", file: "13-practice-problems.md", title: "SQL Practice: Beginner to Expert" },
+      { num: "176", file: "14-sql-interview-questions.md", title: "SQL Rapid-Fire Q&A" },
+    ],
+  },
 ];
 
 // The DSA chapter is rendered as an interactive checklist instead of static

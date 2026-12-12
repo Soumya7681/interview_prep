@@ -64,6 +64,8 @@ export const SEO_KEYWORDS: string[] = [
   "JavaScript interview questions",
   "NestJS interview questions",
   "MongoDB interview questions",
+  "SQL interview questions",
+  "SQL practice questions",
   "system design interview",
   "AI interview questions",
   "LLM interview questions",
