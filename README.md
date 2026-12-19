@@ -13,6 +13,7 @@
 - **Comprehensive Curriculum:** Deep dives into JavaScript, React, Redux, Node.js, NestJS, and MongoDB.
 - **MongoDB in Depth:** 13 chapters — CRUD & query operators, data modelling patterns, Mongoose, indexing, aggregation, transactions & consistency, performance tuning, replication & sharding, advanced features, 25 hands-on query problems with solutions, and a 70-question rapid-fire sheet.
 - **SQL, Beginner to Expert:** 14 chapters on PostgreSQL with one shared sample database — querying, joins, CTEs, schema design, window functions, indexing, transactions, views, triggers, scaling and security, 48 graded practice problems with solutions, and a rapid-fire sheet.
+- **Claude Certification:** 14 chapters — exam formats and full topic lists for all five Claude certifications, plus detailed preparation for Architect – Foundations (CCAR-F): study plan, one chapter per domain, scenario practice questions and a cheat sheet.
 - **Redux in Depth:** 6 TypeScript chapters — core concepts, Redux Toolkit, async thunks, RTK Query, selectors & normalised state, middleware and testing.
 - **MERN Stack + TypeScript:** 10 chapters that wire the whole stack together with types — project setup, typed Express, Mongoose with TS, JWT auth end to end, React with TS, a full-stack CRUD walkthrough, testing, deployment, and a 70-question rapid-fire sheet.
 - **AI / LLM Engineering:** 11 chapters on LLM fundamentals, prompt engineering, embeddings, RAG, tool calling, agents, streaming, evals, AI security, and cost optimization.
@@ -41,6 +42,7 @@ The book is arranged as one path. Chapters are numbered in this order, and every
 | **4 · Revision & career** | Night-Before Revision, Documents & Q&A, Career Roadmaps | 139–148 |
 | **5 · DevOps** | DevOps Fundamentals → Linux → Git → Docker → Kubernetes → CI/CD → Terraform/Ansible → AWS → Monitoring → DevSecOps → SRE/Platform → Scenarios → Rapid-Fire Q&A → 5 Projects | 149–162 |
 | **6 · SQL** | SQL Fundamentals → Querying → Joins → CTEs → Design → Window Functions → Indexing → Transactions → Expert Topics → Practice → Rapid-Fire Q&A | 163–176 |
+| **7 · Claude Certification** | All Certifications → Architect Foundations (Overview, Topics, 5 Domains, Practice, Cheat Sheet) → Associate → Developer → Professional levels | 177–190 |
 
 ---
 

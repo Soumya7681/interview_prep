@@ -320,6 +320,27 @@ export const MANIFEST: Section[] = [
       { num: "176", file: "14-sql-interview-questions.md", title: "SQL Rapid-Fire Q&A" },
     ],
   },
+  // ── Part 7 · Claude certification ──
+  {
+    title: "Claude Certification",
+    folder: "22-claude-certification",
+    chapters: [
+      { num: "177", file: "00-all-certifications.md", title: "All Certifications & Exam Formats" },
+      { num: "178", file: "01-exam-overview.md", title: "Architect Foundations: Overview & Plan" },
+      { num: "179", file: "09-architect-foundations-blueprint.md", title: "Architect Foundations: All Exam Topics" },
+      { num: "180", file: "02-agentic-architecture.md", title: "Agentic Architecture & Orchestration" },
+      { num: "181", file: "03-tool-design-mcp.md", title: "Tool Design & MCP Integration" },
+      { num: "182", file: "04-claude-code.md", title: "Claude Code Configuration & Workflows" },
+      { num: "183", file: "05-prompt-structured-output.md", title: "Prompt Engineering & Structured Output" },
+      { num: "184", file: "06-context-reliability.md", title: "Context Management & Reliability" },
+      { num: "185", file: "07-practice-questions.md", title: "Architect Foundations: Practice Questions" },
+      { num: "186", file: "08-cheat-sheet.md", title: "Architect Foundations: Cheat Sheet" },
+      { num: "187", file: "10-associate-foundations.md", title: "Associate Foundations (CCAO-F)" },
+      { num: "188", file: "11-developer-foundations.md", title: "Developer Foundations (CCDV-F)" },
+      { num: "189", file: "12-developer-professional.md", title: "Developer Professional (CCDV-P)" },
+      { num: "190", file: "13-architect-professional.md", title: "Architect Professional (CCAR-P)" },
+    ],
+  },
 ];
 
 // The DSA chapter is rendered as an interactive checklist instead of static
