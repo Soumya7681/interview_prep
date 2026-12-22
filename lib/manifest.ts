@@ -341,6 +341,30 @@ export const MANIFEST: Section[] = [
       { num: "190", file: "13-architect-professional.md", title: "Architect Professional (CCAR-P)" },
     ],
   },
+  // ── Part 8 · Databricks with Python ──
+  {
+    title: "Databricks",
+    folder: "23-databricks",
+    chapters: [
+      { num: "191", file: "01-lakehouse-platform.md", title: "Platform & the Lakehouse" },
+      { num: "192", file: "02-compute-notebooks.md", title: "Compute, Notebooks & Tools" },
+      { num: "193", file: "03-pyspark-dataframes.md", title: "PySpark DataFrames" },
+      { num: "194", file: "04-delta-lake.md", title: "Delta Lake" },
+      { num: "195", file: "05-unity-catalog-security.md", title: "Unity Catalog & Security" },
+      { num: "196", file: "06-ingestion.md", title: "Ingestion: Auto Loader & Lakeflow Connect" },
+      { num: "197", file: "07-medallion-modeling.md", title: "Medallion, Modelling & Quality" },
+      { num: "198", file: "08-lakeflow-pipelines.md", title: "Lakeflow Declarative Pipelines" },
+      { num: "199", file: "09-structured-streaming.md", title: "Structured Streaming" },
+      { num: "200", file: "10-jobs-cicd.md", title: "Lakeflow Jobs, Git & Bundles" },
+      { num: "201", file: "11-performance-cost.md", title: "Performance, Spark UI & Cost" },
+      { num: "202", file: "12-sql-bi.md", title: "Databricks SQL & AI/BI" },
+      { num: "203", file: "13-mlflow-mlops.md", title: "MLflow & Model Serving" },
+      { num: "204", file: "14-genai-databricks.md", title: "GenAI: LLMs, Vector Search, Agents" },
+      { num: "205", file: "15-certification.md", title: "Data Engineer Associate Certification" },
+      { num: "206", file: "16-hands-on-projects.md", title: "Hands-On Projects" },
+      { num: "207", file: "17-interview-questions.md", title: "Databricks Rapid-Fire Q&A" },
+    ],
+  },
 ];
 
 // The DSA chapter is rendered as an interactive checklist instead of static
